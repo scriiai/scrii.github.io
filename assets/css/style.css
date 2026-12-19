@@ -44,7 +44,7 @@ h2 { font-size: clamp(2.5rem, 3.9vw, 4rem); line-height: 1.05; margin-bottom: 0;
 .hero { padding-bottom: 6.25rem; padding-top: 6.25rem; text-align: center; }
 .hero-content { align-items: center; display: flex; flex-direction: column; gap: 1.5rem; margin: auto; max-width: 65rem; }
 .intro { display: flex; flex-direction: column; gap: 1.25rem; padding-top: 1rem; }
-.intro > p:not(.display-subtitle) { color: var(--muted); font-size: 1.125rem; line-height: 1.5; margin: 0 auto; max-width: 34rem; }
+.intro > p:not(.display-subtitle) { color: var(--muted); font-size: 1.125rem; line-height: 1.5; margin: 0 auto; max-width: 34rem; text-wrap: balance; }
 .intro .display-subtitle { color: var(--accent); }
 
 .problem { border-bottom: 1px solid var(--rule); border-top: 1px solid var(--rule); display: grid; gap: 5rem; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); padding-bottom: 7.5rem; padding-top: 7.5rem; }

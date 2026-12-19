@@ -100,7 +100,8 @@ footer { min-height: 8rem; }
   .site-header { min-height: 4rem; }
   .wordmark img { height: 2.25rem; width: 6.35rem; }
   .hero { padding-bottom: 4.5rem; padding-top: 4.5rem; }
-  h1 { font-size: clamp(2.75rem, 14vw, 3.4rem); }
+  h1 { font-size: clamp(2rem, 10vw, 3.4rem); }
+  .intro .display-subtitle { font-size: clamp(1.25rem, 7vw, 1.75rem); }
   h2 { font-size: clamp(2.25rem, 11vw, 3rem); }
   .problem, .features, .steps-section, .rows-section { padding-bottom: 4.5rem; padding-top: 4.5rem; }
   .problem-copy > p, .answer > p { font-size: 1rem; }

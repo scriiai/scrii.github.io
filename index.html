@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Scriitor is a plain-text, git-backed memory system for long-lived work." />
-  <title>Scrii.ai — A library for work that never closes</title>
+  <meta name="description" content="Scriitor keeps the record of work done with AI agents: what was done, what was decided and why, and what the next session needs to know." />
+  <title>Scriitor: Work with AI agents that leaves a record</title>
   <link rel="icon" href="assets/img/scrii-glyph.png" type="image/png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -12,111 +12,359 @@
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to the content</a>
+
   <header class="site-header">
     <a class="wordmark" href="/" aria-label="Scrii.ai home">
       <img src="assets/img/scrii-wordmark.png" alt="scrii.ai" />
     </a>
-    <a class="github-link" href="https://github.com/scriiai/brulee" target="_blank" rel="noopener noreferrer" aria-label="Visit Scrii.ai on GitHub">
-      <img src="assets/img/github.svg" alt="" />
-    </a>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#what-it-does">What It Does</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#kinds-of-work">Kinds of Work</a></li>
+        <li><a href="#questions">Questions</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <main>
+  <main id="main">
     <section class="hero section">
       <div class="hero-content">
-        <p class="eyebrow accent"><span></span>01 // INTRODUCTION</p>
-        <h1>Every project is a story.</h1>
-        <p class="display-subtitle">Scriitor is the library that keeps yours.</p>
+        <h1>Work with AI agents that leaves a record.</h1>
         <div class="intro">
-          <p>A plain-text, git-backed memory system for long-lived work threads, designed for harmonious collaboration between humans and AI assistants.</p>
-          <button class="install-command" type="button" aria-label="Copy installation command">
-            <code>git clone https://github.com/scriiai/brulee<br />cp -r brulee ~/.claude/skills/</code>
-            <svg aria-hidden="true" viewBox="0 0 16 16"><path d="M5.5 4.5h6v7h-6zM3.5 2.5h6v1h-5v6h-1z" fill="none" stroke="currentColor" stroke-width="1"/></svg>
-          </button>
-          <span class="copy-status" aria-live="polite"></span>
+          <p>
+            Scriitor keeps what your agents did, what was decided and why, in a git repository you own.
+          </p>
+          <p class="display-subtitle">
+            Every session starts from it.
+          </p>
         </div>
+        <!-- Call to action: absent until it is settled where a reader finds Scriitor, and on what terms. -->
       </div>
     </section>
 
-    <section class="problem section">
-      <div class="problem-copy">
-        <p class="eyebrow"><span></span>02 // THE PROBLEM</p>
-        <h2>Where were we?</h2>
-        <p>You leave a thread for six weeks, and the reasoning scatters: your head, somebody else's head, a chat transcript nobody will read again. That is a tax, and you pay it on every return.</p>
-        <p class="accent-text">Your AI assistants pay it on every conversation, because they begin each one knowing nothing.</p>
-      </div>
-      <aside class="lexicon">
-        <div>
-          <p class="label">LEXICON &amp; TRANSLATION</p>
-          <h3>Scriitor <span>[skree-tor]</span></h3>
-          <p class="pronunciation">noun (Romanian) — writer</p>
-        </div>
-        <hr />
-        <p>Scriitor is a library for work that never closes, and <em>scrii</em> is its librarian.</p>
-        <p>A story is a long-lived thread: a customer, a product line, an integration. A chapter opens whenever a story stirs, and fills with plain Markdown pages. All of it lives in an ordinary git repository.</p>
-      </aside>
-    </section>
+    <div class="problem section">
+      <section class="problem-copy" aria-labelledby="the-problem">
+        <h2 class="eyebrow" id="the-problem"><span></span>The Problem</h2>
+        <p>
+          An agent’s session ends, and what it learned ends with it.
+          Nothing obliges the next session to know what the last one settled.
+          A decision made last week can be asked again, or overridden without notice.
+          The result reaches you without the reasoning that produced it.
+        </p>
+      </section>
+      <section class="answer" aria-labelledby="the-answer">
+        <h2 class="eyebrow accent" id="the-answer"><span></span>The Answer</h2>
+        <p>
+          Scriitor gives the work a record: a git repository, separate from any product, where agents write what they did, what was decided and why, and what remains open.
+          Each session starts by reading the record and ends by adding to it.
+          Your rules of work are text in the same repository, so adapting Scriitor to your organization means writing them down.
+        </p>
+      </section>
+    </div>
 
-    <section class="features section">
+    <section class="features section" aria-labelledby="what-it-does">
       <div class="section-heading">
-        <p class="eyebrow"><span></span>03 // ARCHITECTURAL PILASTERS</p>
-        <h2>Designed for longevity. Engineered for truth.</h2>
+        <h2 id="what-it-does">What It Does</h2>
+      </div>
+      <div class="feature-grid claims">
+
+        <details>
+          <summary>
+            <span class="label">Continuity</span>
+            <h3>Every session starts from the record.</h3>
+            <span class="line">A new session, a new agent or a new colleague resumes the work from files, with no hand-over meeting.</span>
+          </summary>
+          <p>
+            Agents record each unit of work on a page: what was done and why.
+            When a line of work ends, a summary states what it accomplished and what it leaves open.
+            The next session reads the summary, the plan, the latest page and the memory, and continues from there.
+            Sessions stay short, because nothing depends on keeping one alive.
+          </p>
+        </details>
+
+        <details>
+          <summary>
+            <span class="label">Decisions</span>
+            <h3>Decide once.</h3>
+            <span class="line">A ruling you give becomes part of the record, with its reason, and later sessions work from it.</span>
+          </summary>
+          <p>
+            When you settle a question, the agent writes the ruling to memory: the rule, why it holds, and when it applies.
+            Memory has scopes, so a ruling about one line of work stays there, and a ruling about the whole project reaches every session.
+            Later sessions know what is settled and what still comes to you.
+          </p>
+        </details>
+
+        <details>
+          <summary>
+            <span class="label">Adaptation</span>
+            <h3>Your rules, in plain text.</h3>
+            <span class="line">Your conventions, constraints and doctrine are written as text the agents read at every start; adopting one needs no change to the tool.</span>
+          </summary>
+          <p>
+            A commit convention, a design doctrine, a rule on where imported documents go: each is a paragraph in the volume’s governance file.
+            A heavier rule, such as a clean room around a source or the confidentiality of client data, is one memory entry.
+            The tool reads only its own files and ignores the rest of the repository, so your own files and conventions do not interfere with it.
+          </p>
+        </details>
+
+        <details>
+          <summary>
+            <span class="label">Beyond Code</span>
+            <h3>For work with a product, and for work without one.</h3>
+            <span class="line">The same record serves building software, writing a specification, and answering whether a project is feasible.</span>
+          </summary>
+          <p>
+            Scriitor records lines of work, whatever they produce.
+            Where the work builds a product, the record sits beside it and explains it.
+            Where the work produces no product, the record is the deliverable: the summary of a feasibility assessment is its answer.
+            Requirements, manuals, a verdict, a list of defects in a standard and drafted correspondence all have a place in it.
+          </p>
+        </details>
+
+        <details>
+          <summary>
+            <span class="label">Separation</span>
+            <h3>What must stay apart stays apart.</h3>
+            <span class="line">The record stays out of the product, and one body of work can be closed to another.</span>
+          </summary>
+          <p>
+            The record lives in its own repository, so it never ships with the product it explains.
+            Each body of work has its own memory, served to its own sessions only.
+            A rule can close a source to part of the project, as a clean room requires, or keep a client’s data out of the record altogether.
+          </p>
+        </details>
+
+        <details>
+          <summary>
+            <span class="label">Ownership</span>
+            <h3>Your record, in your git.</h3>
+            <span class="line">The record is Markdown in a git repository you own; Scriitor adds no server and no database.</span>
+          </summary>
+          <p>
+            Everything Scriitor keeps is a text file you can read, review and revert with the tools you already use.
+            The record moves between machines and operating systems by <code>git push</code> and <code>git pull</code>.
+            If you stop using Scriitor, the record stays readable as it is, with nothing to export.
+          </p>
+        </details>
+
+        <details>
+          <summary>
+            <span class="label">Candour</span>
+            <h3>Every summary says what is left open.</h3>
+            <span class="line">A result arrives with what it accomplished, what it left unverified, and what remains to decide.</span>
+          </summary>
+          <p>
+            Scriitor’s summary states what the work accomplished and what it leaves open.
+            You can ask for more, such as marking each finding as measured or estimated, by writing the rule once.
+            The pages behind a summary hold the reasoning, including the approaches that were dropped and why.
+          </p>
+        </details>
+
+        <details>
+          <summary>
+            <span class="label">Structure</span>
+            <h3>Organized the way the work is divided.</h3>
+            <span class="line">Requirements, reference material and implementation are separate stories, and each hands the next a document.</span>
+          </summary>
+          <p>
+            A project is divided into stories as you see fit: by discipline, by phase, by deliverable.
+            Each story keeps the memory its own sessions need, and no more.
+            What passes from one story to another is a document, such as signed-off requirements or a specification, which the next story takes as its input.
+          </p>
+        </details>
+
+        <details>
+          <summary>
+            <span class="label">Many Repositories</span>
+            <h3>One record for many repositories.</h3>
+            <span class="line">A project that spans several repositories has one record above them all.</span>
+          </summary>
+          <p>
+            A real project seldom lives in one repository.
+            It has products, and beside them the sources it consults: a vendor’s code, a standard, an older system.
+            Scriitor checks them all out beneath the record, each as its own repository, and the record refers to any of them.
+          </p>
+        </details>
+
+        <details>
+          <summary>
+            <span class="label">The Tool</span>
+            <h3>A small tool with specified behaviour.</h3>
+            <span class="line"><code>scrii</code> creates the structure and never touches your content; a written specification says what it does.</span>
+          </summary>
+          <p>
+            The division of labour is strict: the tool creates directories and reports where the work goes, and the agent writes every word of the record.
+            A command that creates something writes only what is absent.
+            A health check reads the whole structure, changes nothing, and reports each problem it finds.
+          </p>
+        </details>
+
+      </div>
+    </section>
+
+    <section class="steps-section section" aria-labelledby="how-it-works">
+      <div class="section-heading">
+        <h2 id="how-it-works">How It Works</h2>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>Open a volume for the project.</h3>
+          <p>
+            A git repository for the record, with the project’s products and reference sources checked out beneath it, each in its own repository.
+          </p>
+        </li>
+        <li>
+          <h3>Write down your rules.</h3>
+          <p>
+            Conventions go in the volume’s governance file; standing decisions go in memory.
+          </p>
+        </li>
+        <li>
+          <h3>Work in chapters.</h3>
+          <p>
+            Each session resumes from the record, does one unit of work, writes its page and commits.
+          </p>
+        </li>
+        <li>
+          <h3>Close each chapter with a summary.</h3>
+          <p>
+            What was accomplished, and what is left open; the next line of work begins from it.
+          </p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="features section" aria-labelledby="kinds-of-work">
+      <div class="section-heading">
+        <h2 id="kinds-of-work">Kinds of Work</h2>
       </div>
       <div class="feature-grid">
         <article>
-          <p class="label">01 / STORIES</p><h3>Stories never close</h3>
-          <p>A page can be finished. A chapter ends where the writing ends. A story never closes. Nothing asks you to predict that an issue will not come back, so when it does, months later, it is simply the next chapter.</p>
+          <h3>Building a product for a client.</h3>
+          <p>
+            Meetings become requirements the client signs off.
+            The requirements feed an architecture, then an implementation, each in its own story.
+            Reviews are recorded with the reason for every finding accepted or declined.
+          </p>
         </article>
         <article>
-          <p class="label">02 / RETRIEVAL</p><h3>Ask, and get exactly what you need</h3>
-          <p>Not the whole shelf: the memory that belongs to you, to the story, and to the chapter, gathered into one answer. A human and an AI assistant are both patrons here, with different needs, and the library answers both.</p>
+          <h3>Answering a question.</h3>
+          <p>
+            A client asks whether a project is feasible, and at what effort.
+            The work reads the sources, and its summary is the answer: a verdict, the weaknesses found, an estimate marked as an estimate, and the questions to settle first.
+            No product is built.
+          </p>
         </article>
         <article>
-          <p class="label">03 / SPEED</p><h3>Nothing blocks you, and nothing is forgotten</h3>
-          <p>No gates, no ceremony, no you cannot proceed until. A problem becomes a plain fact on disk, in sight until it is genuinely fixed.</p>
+          <h3>Working to a standard.</h3>
+          <p>
+            A specification is written before the code, and the implementation never edits it.
+            The text of the standard decides every question it answers, and only what it leaves open comes to you.
+            The defects found in the standard itself are collected for its maintainers.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="rows-section section" aria-labelledby="who-it-is-for">
+      <div class="section-heading">
+        <h2 id="who-it-is-for">Who It Is For</h2>
+      </div>
+      <div class="rows">
+        <article>
+          <h3>If you run the agents.</h3>
+          <p>
+            Start each session from the record, with no context to rebuild by hand.
+            Keep sessions short.
+            Stop explaining the same constraint twice.
+          </p>
         </article>
         <article>
-          <p class="label">04 / COOPERATION</p><h3>Notes, not locks</h3>
-          <p>One repository, readable by everyone on it. When you work across stories you borrow: a note saying what you have open, so nobody writes over what you are reading. No locks, no permissions to administer, ever.</p>
+          <h3>If you commission the work.</h3>
+          <p>
+            Read what was accomplished and what is left open, in prose.
+            Rule on a question once.
+            Keep the record when the engagement ends.
+          </p>
         </article>
         <article>
-          <p class="label">05 / INDEPENDENCE</p><h3>Plain files, yours to keep</h3>
-          <p>Every file is plain text you can open, understand, and correct yourself. Nothing you write depends on Scriitor still being here in ten years.</p>
+          <h3>If you review the work.</h3>
+          <p>
+            Follow each result back to the page that explains it, one commit per change.
+          </p>
         </article>
-        <article class="specification">
-          <p class="label">SPECIFICATION</p>
-          <p class="quotation">"The record of reasoning is as valuable as the binary itself."</p>
+        <article>
+          <h3>If you inherit the work.</h3>
+          <p>
+            Take over from the summaries and the memory, written for a reader who was not there.
+          </p>
+        </article>
+        <article>
+          <h3>If you set the rules of work.</h3>
+          <p>
+            Write a rule once, as text, and have every session read it.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="rows-section section" aria-labelledby="questions">
+      <div class="section-heading">
+        <h2 id="questions">Questions</h2>
+      </div>
+      <div class="rows">
+        <article>
+          <h3>Is Scriitor only for software development?</h3>
+          <p>
+            No.
+            It records lines of work, and a line of work may produce code, a specification, an assessment or a letter.
+          </p>
+        </article>
+        <article>
+          <h3>Where does our data go?</h3>
+          <p>
+            The record is files in a git repository you own and host where you choose.
+            Scriitor runs no server.
+            The agent you use sends what it reads to its model provider, as it does without Scriitor.
+          </p>
+        </article>
+        <article>
+          <h3>Who writes the record?</h3>
+          <p>
+            The agent writes it, as part of the work, and commits it.
+            People read it, review it in git, and correct it like any other document.
+          </p>
+        </article>
+        <article>
+          <h3>What does it take to adopt?</h3>
+          <p>
+            Open a volume, check out your repositories beneath it, and write down your rules.
+            The rules grow with the work: each ruling you give is recorded when you give it.
+          </p>
+        </article>
+        <article>
+          <h3>What if we stop using it?</h3>
+          <p>
+            The record stays where it is, as Markdown in git, readable with no tool.
+          </p>
         </article>
       </div>
     </section>
 
     <section class="closing section">
-      <p class="eyebrow accent"><span></span>04 // POSTLUDE</p>
-      <h2>Come back in three months and lose nothing.</h2>
-      <p class="display-subtitle">Your project already has a story. Give it a writer.</p>
-      <a class="github-button" href="https://github.com/scriiai/brulee" target="_blank" rel="noopener noreferrer">
-        <img src="assets/img/github.svg" alt="" /> Check us on GitHub
-      </a>
+      <img class="glyph" src="assets/img/scrii-glyph.png" alt="" />
+      <p class="display-subtitle">
+        Scriitor keeps the record of work done with AI agents: what was done, what was decided and why, and what the next session needs to know.
+      </p>
+      <!-- Call to action, again: absent for the same reason as in the hero. -->
     </section>
   </main>
 
   <footer>
     <a class="wordmark" href="/" aria-label="Scrii.ai home"><img src="assets/img/scrii-wordmark.png" alt="scrii.ai" /></a>
-    <small>© 2026 Scrii.ai. Under MIT &amp; Creative Commons.</small>
   </footer>
-
-  <script>
-    const command = document.querySelector(".install-command");
-    const status = document.querySelector(".copy-status");
-    command.addEventListener("click", async () => {
-      try {
-        await navigator.clipboard.writeText("git clone https://github.com/scriiai/brulee\ncp -r brulee ~/.claude/skills/");
-        status.textContent = "Copied";
-        setTimeout(() => { status.textContent = ""; }, 1500);
-      } catch {
-        status.textContent = "Copy unavailable";
-      }
-    });
-  </script>
 </body>
 </html>

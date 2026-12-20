@@ -18,7 +18,7 @@ html { scroll-behavior: smooth; }
    Newsreader's x-height is .426 of its size, so .49 sets it 1.15 times as
    large, the factor the videos use against the sans. The font shorthand
    resets the adjustment; a rule that sets only font-family must reset it. */
-body { margin: 0; background: var(--canvas); color: var(--ink); font-family: var(--serif); font-size-adjust: .49; -webkit-font-smoothing: antialiased; }
+body { margin: 0; background: var(--canvas); color: var(--ink); font-family: var(--serif); font-size-adjust: .49; font-weight: 450; -webkit-font-smoothing: antialiased; }
 h1, h2, h3, h4, .site-header nav { font-family: var(--sans); font-size-adjust: none; }
 a { color: inherit; }
 img { display: block; max-width: 100%; }
@@ -32,7 +32,7 @@ code { font-family: var(--mono); font-size: .9em; font-size-adjust: none; }
 .site-header { border-bottom: 1px solid var(--rule); gap: 1rem 2rem; min-height: 5rem; }
 .wordmark img { height: 3rem; width: 8.47rem; object-fit: contain; }
 .site-header ul { display: flex; flex-wrap: wrap; gap: .25rem 1.75rem; justify-content: flex-end; list-style: none; margin: 0; padding: 0; }
-.site-header nav a { color: var(--muted); font-size: .875rem; text-decoration: none; }
+.site-header nav a { color: var(--muted); font-size: .875rem; font-weight: 400; text-decoration: none; }
 .site-header nav a:hover { color: var(--ink); text-decoration: underline; }
 
 .section { padding-left: var(--gutter); padding-right: var(--gutter); max-width: 1440px; margin-left: auto; margin-right: auto; }
@@ -49,7 +49,7 @@ h2 { font-size: clamp(2.5rem, 3.9vw, 4rem); line-height: 1.05; margin-bottom: 0;
 .hero { padding-bottom: 6.25rem; padding-top: 6.25rem; text-align: center; }
 .hero-content { align-items: center; display: flex; flex-direction: column; gap: 1.5rem; margin: auto; max-width: 65rem; }
 .intro { display: flex; flex-direction: column; gap: 1.25rem; padding-top: 1rem; }
-.intro > p:not(.display-subtitle) { color: var(--muted); font-size: 1.125rem; line-height: 1.5; margin: 0 auto; max-width: 34rem; text-wrap: balance; }
+.intro > p:not(.display-subtitle) { font-size: 1.375rem; line-height: 1.5; margin: 0 auto; max-width: 34rem; text-wrap: balance; }
 .intro .display-subtitle { color: var(--accent); }
 
 .problem { border-bottom: 1px solid var(--rule); border-top: 1px solid var(--rule); display: grid; gap: 5rem; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); padding-bottom: 7.5rem; padding-top: 7.5rem; }
@@ -64,13 +64,13 @@ h2 { font-size: clamp(2.5rem, 3.9vw, 4rem); line-height: 1.05; margin-bottom: 0;
 .feature-grid article, .feature-grid details { border-bottom: 1px solid var(--rule); border-right: 1px solid var(--rule); }
 .feature-grid article { padding: 2.5rem 1.5rem; }
 .feature-grid h3, .feature-grid h4 { font-size: 1.75rem; line-height: 1.2; margin: 0 0 1.25rem; }
-.feature-grid article > p:last-child { color: var(--muted); font-size: .875rem; line-height: 1.65; margin-bottom: 0; }
+.feature-grid article > p:last-child { font-size: .875rem; line-height: 1.65; margin-bottom: 0; }
 
 .pairs, .claims { grid-template-columns: repeat(2, 1fr); }
 .claim-group + .claim-group { margin-top: 6rem; }
 .group-heading { align-items: baseline; display: grid; gap: .75rem 2rem; grid-template-columns: minmax(0, 27rem) minmax(0, 1fr); margin-bottom: 2rem; }
 .group-heading h3 { font-size: clamp(1.75rem, 2.5vw, 2.25rem); line-height: 1.15; margin: 0; text-wrap: balance; }
-.group-heading p { color: var(--muted); font-size: 1.125rem; line-height: 1.6; margin: 0; max-width: 40rem; }
+.group-heading p { font-size: 1.125rem; line-height: 1.6; margin: 0; max-width: 40rem; }
 .claims details:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .claims summary { cursor: pointer; display: block; list-style: none; padding: 2.5rem 4rem 2.5rem 1.5rem; position: relative; }
 .claims summary::-webkit-details-marker { display: none; }
@@ -79,14 +79,14 @@ h2 { font-size: clamp(2.5rem, 3.9vw, 4rem); line-height: 1.05; margin-bottom: 0;
 .claims summary:hover { background: var(--paper); }
 .claims .label { color: var(--muted); display: block; font-family: var(--mono); font-size: .6875rem; font-size-adjust: none; text-transform: uppercase; }
 .claims h4 { font-size: 1.5rem; margin: 1.25rem 0; }
-.claims .line { color: var(--muted); display: block; font-size: 1rem; line-height: 1.55; }
+.claims .line { display: block; font-size: 1rem; line-height: 1.55; }
 .claims details > p { border-top: 1px solid var(--rule); font-size: .9375rem; line-height: 1.65; margin: 0 1.5rem; padding: 1.5rem 0 2.5rem; }
 
 .steps { border-top: 1px solid var(--rule); counter-reset: step; list-style: none; margin: 0; padding: 0; }
 .steps li { align-items: baseline; border-bottom: 1px solid var(--rule); counter-increment: step; display: grid; gap: .5rem 2rem; grid-template-columns: 3rem minmax(0, 24rem) minmax(0, 1fr); padding: 2rem 0; }
 .steps li::before { color: var(--accent); content: counter(step, decimal-leading-zero); font: .875rem var(--mono); }
 .steps h3, .rows h3 { font-size: 1.5rem; line-height: 1.2; margin: 0; }
-.steps p, .rows p { color: var(--muted); font-size: 1rem; line-height: 1.65; margin: 0; max-width: 40rem; }
+.steps p, .rows p { font-size: 1rem; line-height: 1.65; margin: 0; max-width: 40rem; }
 
 .rows { border-top: 1px solid var(--rule); }
 .rows article { align-items: baseline; border-bottom: 1px solid var(--rule); display: grid; gap: .75rem 2rem; grid-template-columns: minmax(0, 27rem) minmax(0, 1fr); padding: 2rem 0; }
@@ -111,6 +111,7 @@ footer { min-height: 8rem; }
   .wordmark img { height: 2.25rem; width: 6.35rem; }
   .hero { padding-bottom: 4.5rem; padding-top: 4.5rem; }
   h1 { font-size: clamp(2rem, 10vw, 3.4rem); }
+  .intro > p:not(.display-subtitle) { font-size: 1.125rem; }
   .intro .display-subtitle { font-size: clamp(1.25rem, 7vw, 1.75rem); }
   h2 { font-size: clamp(2.25rem, 11vw, 3rem); }
   .problem, .features, .steps-section, .rows-section { padding-bottom: 4.5rem; padding-top: 4.5rem; }

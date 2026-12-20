@@ -53,13 +53,15 @@
           Nothing obliges the next session to know what the last one settled.
           A decision made last week can be asked again, or overridden without notice.
           The result reaches you without the reasoning that produced it.
+          A specification says what to build, and long work needs more than that written down: the plan it follows, how far it has come, what was ruled on the way, and what waits on what.
         </p>
       </section>
       <section class="answer" aria-labelledby="the-answer">
         <h2 class="eyebrow accent" id="the-answer"><span></span>The Answer</h2>
         <p>
-          Scriitor gives the work a record: a git repository, separate from any product, where agents write what they did, what was decided and why, and what remains open.
+          Scriitor gives the work a record: a git repository, separate from any product, where agents write the plan they follow, what they did, what was decided and why, and what remains open.
           Each session starts by reading the record and ends by adding to it.
+          The record says where the work stands, so the work can run long, stop, and resume in whatever order the day requires.
           Your rules of work are text in the same repository, so adapting Scriitor to your organization means writing them down.
         </p>
       </section>
@@ -69,141 +71,251 @@
       <div class="section-heading">
         <h2 id="what-it-does">What It Does</h2>
       </div>
-      <div class="feature-grid claims">
 
-        <details>
-          <summary>
-            <span class="label">Continuity</span>
-            <h3>Every session starts from the record.</h3>
-            <span class="line">A new session, a new agent or a new colleague resumes the work from files, with no hand-over meeting.</span>
-          </summary>
+      <div class="claim-group">
+        <div class="group-heading">
+          <h3>It keeps long work on course.</h3>
           <p>
-            Agents record each unit of work on a page: what was done and why.
-            When a line of work ends, a summary states what it accomplished and what it leaves open.
-            The next session reads the summary, the plan, the latest page and the memory, and continues from there.
-            Sessions stay short, because nothing depends on keeping one alive.
+            Work that spans many sessions follows a plan, keeps its rulings, and resumes in whatever order the day requires.
           </p>
-        </details>
+        </div>
+        <div class="feature-grid claims">
 
-        <details>
-          <summary>
-            <span class="label">Decisions</span>
-            <h3>Decide once.</h3>
-            <span class="line">A ruling you give becomes part of the record, with its reason, and later sessions work from it.</span>
-          </summary>
-          <p>
-            When you settle a question, the agent writes the ruling to memory: the rule, why it holds, and when it applies.
-            Memory has scopes, so a ruling about one line of work stays there, and a ruling about the whole project reaches every session.
-            Later sessions know what is settled and what still comes to you.
-          </p>
-        </details>
+          <details>
+            <summary>
+              <span class="label">Continuity</span>
+              <h4>Every session starts from the record.</h4>
+              <span class="line">A new session, a new agent or a new colleague resumes the work from files, with no hand-over meeting.</span>
+            </summary>
+            <p>
+              Agents record each unit of work on a page: what was done and why.
+              When a line of work ends, a summary states what it accomplished and what it leaves open.
+              The next session reads the summary, the plan, the latest page and the memory, and continues from there.
+              Sessions stay short, because nothing depends on keeping one alive.
+            </p>
+          </details>
 
-        <details>
-          <summary>
-            <span class="label">Adaptation</span>
-            <h3>Your rules, in plain text.</h3>
-            <span class="line">Your conventions, constraints and doctrine are written as text the agents read at every start; adopting one needs no change to the tool.</span>
-          </summary>
-          <p>
-            A commit convention, a design doctrine, a rule on where imported documents go: each is a paragraph in the volume’s governance file.
-            A heavier rule, such as a clean room around a source or the confidentiality of client data, is one memory entry.
-            The tool reads only its own files and ignores the rest of the repository, so your own files and conventions do not interfere with it.
-          </p>
-        </details>
+          <details>
+            <summary>
+              <span class="label">Plans</span>
+              <h4>One plan, many sessions.</h4>
+              <span class="line">Work too long for one session follows a written plan, phase by phase, and each session takes it up where the last one left it.</span>
+            </summary>
+            <p>
+              Work too long for one session begins with a plan: what is to be done, in what order, and why.
+              The plan is reviewed before the work starts, and written so that a session with no other briefing can follow it.
+              Each phase ends with a page and a commit, and the next phase starts in a fresh session that reads the plan and the page.
+              When a decision overtakes part of the plan, the plan is annotated where it changes, and a change to its scope or its order waits for your approval.
+              When the line of work closes, what the plan left unfinished is carried forward in memory or dropped, and the summary says what is left open.
+            </p>
+          </details>
 
-        <details>
-          <summary>
-            <span class="label">Beyond Code</span>
-            <h3>For building products, and for settling questions.</h3>
-            <span class="line">The same record serves building software, writing a specification, and answering whether a project is feasible.</span>
-          </summary>
-          <p>
-            Scriitor records lines of work, whatever they produce.
-            Where the work builds a product, the record sits beside it and explains it.
-            Where the work produces no product, the record is the deliverable: the summary of a feasibility assessment is its answer.
-            Requirements, manuals, a verdict, a list of defects in a standard and drafted correspondence all have a place in it.
-          </p>
-        </details>
+          <details>
+            <summary>
+              <span class="label">Decisions</span>
+              <h4>Decide once.</h4>
+              <span class="line">A ruling you give becomes part of the record, with its reason, and later sessions work from it.</span>
+            </summary>
+            <p>
+              When you settle a question, the agent writes the ruling to memory: the rule, why it holds, and when it applies.
+              Memory has scopes, so a ruling about one line of work stays there, and a ruling about the whole project reaches every session.
+              Later sessions know what is settled and what still comes to you.
+            </p>
+          </details>
 
-        <details>
-          <summary>
-            <span class="label">Separation</span>
-            <h3>What must stay apart stays apart.</h3>
-            <span class="line">The record stays out of the product, and one body of work can be closed to another.</span>
-          </summary>
-          <p>
-            The record lives in its own repository, so it never ships with the product it explains.
-            Each body of work has its own memory, served to its own sessions only.
-            A rule can close a source to part of the project, as a clean room requires, or keep a client’s data out of the record altogether.
-          </p>
-        </details>
+          <details>
+            <summary>
+              <span class="label">Any Order</span>
+              <h4>Any line of work can wait.</h4>
+              <span class="line">Set a line of work aside when priorities change, and resume it later from its own record, while other work goes on.</span>
+            </summary>
+            <p>
+              Work seldom runs in a straight line: an answer is late, a defect interrupts, one part must wait for another.
+              Each line of work is a chapter with its own pages, plan and memory, and nothing closes it.
+              Any chapter resumes by name, at any time, while others begin around it.
+              Each body of work is a story with its own memory, so resuming one brings back its own context and no other’s.
+              When one story waits for another, the record says what it waits for, where the sessions of both will read it.
+              Work resumes from its latest page, so an interruption costs at most the unit of work in progress.
+            </p>
+          </details>
 
-        <details>
-          <summary>
-            <span class="label">Ownership</span>
-            <h3>Your record, in your git.</h3>
-            <span class="line">The record is Markdown in a git repository you own; Scriitor adds no server and no database.</span>
-          </summary>
-          <p>
-            Everything Scriitor keeps is a text file you can read, review and revert with the tools you already use.
-            The record moves between machines and operating systems by <code>git push</code> and <code>git pull</code>.
-            If you stop using Scriitor, the record stays readable as it is, with nothing to export.
-          </p>
-        </details>
+          <details>
+            <summary>
+              <span class="label">Size</span>
+              <h4>Long projects, short sessions.</h4>
+              <span class="line">A session starts from one chapter’s summary, its plan, its latest page and the memory, however much the project has recorded.</span>
+            </summary>
+            <p>
+              A project’s record grows with every unit of work, and no session reads it whole.
+              A session reads the summary of the chapter it resumes, the plan, the latest page and the memory.
+              It opens an earlier page only when a question sends it there.
+              A chapter ends at its deliverable, and the next line of work begins from its summary.
+              Memory is kept small by rule: an entry earns its place by a decision it will inform.
+            </p>
+          </details>
 
-        <details>
-          <summary>
-            <span class="label">Candour</span>
-            <h3>Every summary says what is left open.</h3>
-            <span class="line">A result arrives with what it accomplished, what it left unverified, and what remains to decide.</span>
-          </summary>
-          <p>
-            Scriitor’s summary states what the work accomplished and what it leaves open.
-            You can ask for more, such as marking each finding as measured or estimated, by writing the rule once.
-            The pages behind a summary hold the reasoning, including the approaches that were dropped and why.
-          </p>
-        </details>
-
-        <details>
-          <summary>
-            <span class="label">Structure</span>
-            <h3>Organized the way the work is divided.</h3>
-            <span class="line">Requirements, reference material and implementation are separate stories, and each hands the next a document.</span>
-          </summary>
-          <p>
-            A project is divided into stories as you see fit: by discipline, by phase, by deliverable.
-            Each story keeps the memory its own sessions need, and no more.
-            What passes from one story to another is a document, such as signed-off requirements or a specification, which the next story takes as its input.
-          </p>
-        </details>
-
-        <details>
-          <summary>
-            <span class="label">Many Repositories</span>
-            <h3>One record for many repositories.</h3>
-            <span class="line">A project that spans several repositories has one record above them all.</span>
-          </summary>
-          <p>
-            A real project seldom lives in one repository.
-            It has products, and beside them the sources it consults: a vendor’s code, a standard, an older system.
-            Scriitor checks them all out beneath the record, each as its own repository, and the record refers to any of them.
-          </p>
-        </details>
-
-        <details>
-          <summary>
-            <span class="label">The Tool</span>
-            <h3>A small tool with specified behaviour.</h3>
-            <span class="line"><code>scrii</code> creates the structure and never touches your content; a written specification says what it does.</span>
-          </summary>
-          <p>
-            The division of labour is strict: the tool creates directories and reports where the work goes, and the agent writes every word of the record.
-            A command that creates something writes only what is absent.
-            A health check reads the whole structure, changes nothing, and reports each problem it finds.
-          </p>
-        </details>
-
+        </div>
       </div>
+
+      <div class="claim-group">
+        <div class="group-heading">
+          <h3>It fits the way you work.</h3>
+          <p>
+            Your team, your rules, your division of the work, your repositories.
+          </p>
+        </div>
+        <div class="feature-grid claims">
+
+          <details>
+            <summary>
+              <span class="label">Teams</span>
+              <h4>A team shares one record.</h4>
+              <span class="line">Each person directs their agents under their own id, and the team’s work meets in one repository, as its code does.</span>
+            </summary>
+            <p>
+              A team works in one volume.
+              Every run of Scriitor has a user.
+              A volume keeps each user’s memory apart: your preferences and working rules reach your sessions and no one else’s.
+              What the project needs to know is kept for everyone: the memory of the volume reaches every session, and the memory of a story reaches every session of that story.
+              The chapter you work in is the state of your own checkout, so one person’s place in the work does not move another’s.
+              Commits meet in git, which reports where they conflict, as it does for code.
+            </p>
+          </details>
+
+          <details>
+            <summary>
+              <span class="label">Adaptation</span>
+              <h4>Your rules, in plain text.</h4>
+              <span class="line">Your conventions, constraints and doctrine are written as text the agents read at every start; adopting one needs no change to the tool.</span>
+            </summary>
+            <p>
+              A commit convention, a design doctrine, a rule on where imported documents go: each is a paragraph in the volume’s governance file.
+              A heavier rule, such as a clean room around a source or the confidentiality of client data, is one memory entry.
+              The tool reads only its own files and ignores the rest of the repository, so your own files and conventions do not interfere with it.
+            </p>
+          </details>
+
+          <details>
+            <summary>
+              <span class="label">Structure</span>
+              <h4>Organized the way the work is divided.</h4>
+              <span class="line">Requirements, reference material and implementation are separate stories, and each hands the next a document.</span>
+            </summary>
+            <p>
+              A project is divided into stories as you see fit: by discipline, by phase, by deliverable.
+              Each story keeps the memory its own sessions need, and no more.
+              What passes from one story to another is a document, such as signed-off requirements or a specification, which the next story takes as its input.
+            </p>
+          </details>
+
+          <details>
+            <summary>
+              <span class="label">Many Repositories</span>
+              <h4>One record for many repositories.</h4>
+              <span class="line">A project that spans several repositories has one record above them all.</span>
+            </summary>
+            <p>
+              A real project seldom lives in one repository.
+              It has products, and beside them the sources it consults: a vendor’s code, a standard, an older system.
+              Scriitor checks them all out beneath the record, each as its own repository, and the record refers to any of them.
+            </p>
+          </details>
+
+          <details>
+            <summary>
+              <span class="label">Beyond Code</span>
+              <h4>For building products, and for settling questions.</h4>
+              <span class="line">The same record serves building software, writing a specification, and answering whether a project is feasible.</span>
+            </summary>
+            <p>
+              Scriitor records lines of work, whatever they produce.
+              Where the work builds a product, the record sits beside it and explains it.
+              Where the work produces no product, the record is the deliverable: the summary of a feasibility assessment is its answer.
+              Requirements, manuals, a verdict, a list of defects in a standard and drafted correspondence all have a place in it.
+            </p>
+          </details>
+
+          <details>
+            <summary>
+              <span class="label">Separation</span>
+              <h4>What must stay apart stays apart.</h4>
+              <span class="line">The record stays out of the product, and one body of work can be closed to another.</span>
+            </summary>
+            <p>
+              The record lives in its own repository, so it never ships with the product it explains.
+              Each body of work has its own memory, served to its own sessions only.
+              A rule can close a source to part of the project, as a clean room requires, or keep a client’s data out of the record altogether.
+            </p>
+          </details>
+
+        </div>
+      </div>
+
+      <div class="claim-group">
+        <div class="group-heading">
+          <h3>It leaves a record you can read and keep.</h3>
+          <p>
+            Every result has its reason beside it, in files you own.
+          </p>
+        </div>
+        <div class="feature-grid claims">
+
+          <details>
+            <summary>
+              <span class="label">Traceability</span>
+              <h4>Follow any result back to its reason.</h4>
+              <span class="line">Each unit of work leaves a commit and a page, so a reviewer reads what changed and why it changed.</span>
+            </summary>
+            <p>
+              An agent ends each unit of work by committing what it changed and writing a page: what was done and why.
+              The page is committed when the work is, so the two histories run in step: the product’s says what changed, and the record’s says why.
+              The record itself is committed one change at a time, and any change can be reverted alone.
+              A ruling is kept with its reason and with the cases it applies to.
+            </p>
+          </details>
+
+          <details>
+            <summary>
+              <span class="label">Candour</span>
+              <h4>Every summary says what is left open.</h4>
+              <span class="line">A result arrives with what it accomplished, what it left unverified, and what remains to decide.</span>
+            </summary>
+            <p>
+              Scriitor’s summary states what the work accomplished and what it leaves open.
+              You can ask for more, such as marking each finding as measured or estimated, by writing the rule once.
+              The pages behind a summary hold the reasoning, including the approaches that were dropped and why.
+            </p>
+          </details>
+
+          <details>
+            <summary>
+              <span class="label">Ownership</span>
+              <h4>Your record, in your git.</h4>
+              <span class="line">The record is Markdown in a git repository you own; Scriitor adds no server and no database.</span>
+            </summary>
+            <p>
+              Everything Scriitor keeps is a text file you can read, review and revert with the tools you already use.
+              The record moves between machines and operating systems by <code>git push</code> and <code>git pull</code>.
+              If you stop using Scriitor, the record stays readable as it is, with nothing to export.
+            </p>
+          </details>
+
+          <details>
+            <summary>
+              <span class="label">The Tool</span>
+              <h4>A small tool with specified behaviour.</h4>
+              <span class="line"><code>scrii</code> creates the structure and never touches your content; a written specification says what it does.</span>
+            </summary>
+            <p>
+              The division of labour is strict: the tool creates directories and reports where the work goes, and the agent writes every word of the record.
+              A command that creates something writes only what is absent.
+              A health check reads the whole structure, changes nothing, and reports each problem it finds.
+            </p>
+          </details>
+
+        </div>
+      </div>
+
     </section>
 
     <section class="steps-section section" aria-labelledby="how-it-works">
@@ -224,9 +336,16 @@
           </p>
         </li>
         <li>
+          <h3>Plan the work.</h3>
+          <p>
+            A line of work with several phases begins with a plan, reviewed before the work starts.
+          </p>
+        </li>
+        <li>
           <h3>Work in chapters.</h3>
           <p>
             Each session resumes from the record, does one unit of work, writes its page and commits.
+            Any chapter can be set aside and resumed later.
           </p>
         </li>
         <li>
@@ -242,7 +361,7 @@
       <div class="section-heading">
         <h2 id="kinds-of-work">Kinds of Work</h2>
       </div>
-      <div class="feature-grid">
+      <div class="feature-grid pairs">
         <article>
           <h3>Building a product for a client.</h3>
           <p>
@@ -267,6 +386,14 @@
             The defects found in the standard itself are collected for its maintainers.
           </p>
         </article>
+        <article>
+          <h3>Keeping several lines of work moving.</h3>
+          <p>
+            A specification, its implementation and the study of a reference advance in turn, each in its own story.
+            A question raised in one sends you to another, which resumes from its own record.
+            Work that waits for an answer waits, and the rest goes on.
+          </p>
+        </article>
       </div>
     </section>
 
@@ -281,11 +408,13 @@
             Start each session from the record, with no context to rebuild by hand.
             Keep sessions short.
             Stop explaining the same constraint twice.
+            Set one line of work aside for another, and resume it where its record stands.
           </p>
         </article>
         <article>
           <h3>If you commission the work.</h3>
           <p>
+            Read the plan before the work starts.
             Read what was accomplished and what is left open, in prose.
             Rule on a question once.
             Keep the record when the engagement ends.
@@ -318,6 +447,13 @@
       </div>
       <div class="rows">
         <article>
+          <h3>We already write specifications. What does Scriitor add?</h3>
+          <p>
+            Keep writing them: a specification is a document that one story produces and the next takes as its input.
+            Scriitor keeps what the work adds to it: the plan, what each step did and why, what was ruled on the way, and what is still open.
+          </p>
+        </article>
+        <article>
           <h3>Is Scriitor only for software development?</h3>
           <p>
             No.
@@ -344,6 +480,21 @@
           <p>
             Open a volume, check out your repositories beneath it, and write down your rules.
             The rules grow with the work: each ruling you give is recorded when you give it.
+          </p>
+        </article>
+        <article>
+          <h3>Can a team work on one project?</h3>
+          <p>
+            Yes.
+            Each person has an id and a memory of their own in the record, and everyone’s commits meet in git.
+            Scriitor does not decide who works on what; that stays with you, as it does for code.
+          </p>
+        </article>
+        <article>
+          <h3>What happens when the work is interrupted?</h3>
+          <p>
+            It resumes from its latest page.
+            Each unit of work ends with a page and a commit, so an interruption costs at most the unit in progress, and no other line of work is touched.
           </p>
         </article>
         <article>

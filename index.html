@@ -131,7 +131,7 @@
             </summary>
             <p>
               Work seldom runs in a straight line: an answer is late, a defect interrupts, one part must wait for another.
-              Each line of work is a chapter with its own pages, plan and memory, and nothing closes it.
+              Each line of work is a chapter with its own pages, plan and memory.
               Any chapter resumes by name, at any time, while others begin around it.
               An earlier chapter reopens to take a correction or a clarification, and the chapters begun since stand as they are.
               Each body of work is a story with its own memory, so resuming one brings back its own context and no other’s.
@@ -147,7 +147,7 @@
               <span class="line">A revision of a specification is recorded with its reason, so a later reader can tell work built to the earlier text from a mistake.</span>
             </summary>
             <p>
-              Specifications change while the work is under way.
+              Specifications may change while the work is under way, often because building it shows what the text left open.
               A specification is a document under git, in the record or beside it, so each revision is a commit, and the page written with it says what changed and why.
               When the revision affects work already done, the record says so where the sessions of that work will read it.
               A person or an agent who finds the implementation at odds with the specification reads in the record which of the two is the newer, and what was left to bring up to date.
@@ -158,13 +158,13 @@
             <summary>
               <span class="label">Size</span>
               <h4>Long projects, short sessions.</h4>
-              <span class="line">A session starts from one chapter’s summary, its plan, its latest page and the memory, however much the project has recorded.</span>
+              <span class="line">A session reads the memory, the plan and the latest page, however much the project has recorded.</span>
             </summary>
             <p>
               A project’s record grows with every unit of work, and no session reads it whole.
-              A session reads the summary of the chapter it resumes, the plan, the latest page and the memory.
+              A session reads the memory, the plan of the chapter it resumes and that chapter’s latest page.
               It opens an earlier page only when a question sends it there.
-              A chapter ends at its deliverable, and the next line of work begins from its summary.
+              A chapter ends at its deliverable with a summary, and later work reads the summary in place of the pages behind it.
               Memory is kept small by rule: an entry earns its place by a decision it will inform.
             </p>
           </details>
@@ -184,14 +184,14 @@
           <details>
             <summary>
               <span class="label">Teams</span>
-              <h4>A team shares one record.</h4>
-              <span class="line">Each person directs their agents under their own id, and the team’s work meets in one repository, as its code does.</span>
+              <h4>A team works across many records.</h4>
+              <span class="line">Each project is a volume of its own, shared with the people who work on it, and each person keeps the volumes they need in a library of their own.</span>
             </summary>
             <p>
-              A team works in one volume.
-              Every run of Scriitor has a user.
-              A volume keeps each user’s memory apart: your preferences and working rules reach your sessions and no one else’s.
-              What the project needs to know is kept for everyone: the memory of the volume reaches every session, and the memory of a story reaches every session of that story.
+              A company’s work divides into volumes: one for each project, product or study, arranged on shelves as the company sees fit.
+              Each volume is its own git repository, so it reaches only the people given that repository.
+              Each person keeps a library of the volumes they work on, and is known to each by the same id.
+              Several people can work in one volume: each has a memory of their own in the shared record, served to their sessions alone, while the memory of the volume and of each story reaches everyone who works there.
               The chapter you work in is the state of your own checkout, so one person’s place in the work does not move another’s.
               Commits meet in git, which reports where they conflict, as it does for code.
             </p>

@@ -74,9 +74,12 @@ h2 { font-size: clamp(2.5rem, 3.9vw, 4rem); line-height: 1.05; margin-bottom: 0;
 .claims details:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .claims summary { cursor: pointer; display: block; list-style: none; padding: 2.5rem 4rem 2.5rem 1.5rem; position: relative; }
 .claims summary::-webkit-details-marker { display: none; }
-.claims summary::after { color: var(--accent); content: "+"; font: 1.25rem/1 var(--mono); position: absolute; right: 1.5rem; top: 2.4rem; }
-.claims details[open] summary::after { content: "\2212"; }
-.claims summary:hover { background: var(--paper); }
+/* The toggle is a ring with a plus or a minus drawn in it, so its strokes
+   are crisp and as thick as set here; hovering the card fills the ring. */
+.claims summary { --bar: var(--accent); --fill: transparent; --upright: .75rem; }
+.claims details[open] summary { --upright: 0rem; }
+.claims summary::after { background: linear-gradient(var(--bar), var(--bar)) center / .75rem 2px no-repeat, linear-gradient(var(--bar), var(--bar)) center / 2px var(--upright) no-repeat, var(--fill); border: 2px solid var(--accent); border-radius: 50%; content: ""; height: 2rem; position: absolute; right: 1.5rem; top: 1.9rem; width: 2rem; }
+.claims summary:hover { --bar: var(--canvas); --fill: var(--accent); background: var(--paper); }
 .claims .label { color: var(--muted); display: block; font-family: var(--mono); font-size: .6875rem; font-size-adjust: none; text-transform: uppercase; }
 .claims h4 { font-size: 1.5rem; margin: 1.25rem 0; }
 .claims .line { display: block; font-size: 1rem; line-height: 1.55; }
@@ -121,7 +124,7 @@ footer { min-height: 8rem; }
   .claim-group + .claim-group { margin-top: 4rem; }
   .feature-grid article { padding: 2rem 1.5rem; }
   .claims summary { padding: 2rem 3.5rem 2rem 1.5rem; }
-  .claims summary::after { top: 1.9rem; }
+  .claims summary::after { top: 1.4rem; }
   .closing { padding-bottom: 5rem; padding-top: 5rem; }
   .closing .display-subtitle { font-size: 1.5rem; }
   footer { min-height: 6rem; }
@@ -129,6 +132,11 @@ footer { min-height: 8rem; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+}
+
+@media (forced-colors: active) {
+  .claims summary::after { background: none; content: "+"; display: grid; font: 1.25rem/1 var(--mono); place-items: center; }
+  .claims details[open] summary::after { content: "\2212"; }
 }
 
 @media print {

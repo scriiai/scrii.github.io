@@ -13,7 +13,9 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+/* The header sticks to the top of the viewport, 5rem tall with its rule
+   below, so a jump to an anchor stops 1.5rem below that rule. */
+html { scroll-behavior: smooth; scroll-padding-top: 6.5rem; }
 /* Schibsted Grotesk sets titles only; Newsreader sets the text under them.
    Newsreader's x-height is .426 of its size, so .49 sets it 1.15 times as
    large, the factor the videos use against the sans. The font shorthand
@@ -25,11 +27,11 @@ img { display: block; max-width: 100%; }
 code { font-family: var(--mono); font-size: .9em; font-size-adjust: none; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
-.skip-link { background: var(--paper); left: -100vw; padding: .5rem 1rem; position: absolute; top: 0; }
+.skip-link { background: var(--paper); left: -100vw; padding: .5rem 1rem; position: absolute; top: 0; z-index: 2; }
 .skip-link:focus { left: 0; }
 
 .site-header, footer { align-items: center; display: flex; justify-content: space-between; padding: 1rem var(--gutter); }
-.site-header { border-bottom: 1px solid var(--rule); gap: 1rem 2rem; min-height: 5rem; }
+.site-header { background: var(--canvas); border-bottom: 1px solid var(--rule); gap: 1rem 2rem; min-height: 5rem; position: sticky; top: 0; z-index: 1; }
 .wordmark img { height: 3rem; width: 8.47rem; object-fit: contain; }
 .site-header ul { display: flex; flex-wrap: wrap; gap: .25rem 1.75rem; justify-content: flex-end; list-style: none; margin: 0; padding: 0; }
 .site-header nav a { color: var(--muted); font-size: .875rem; font-weight: 400; text-decoration: none; }
@@ -109,8 +111,10 @@ footer { min-height: 8rem; }
 }
 
 @media (max-width: 600px) {
+  /* On a phone the header shows no links, so it scrolls away with the page. */
+  html { scroll-padding-top: 0; }
   .site-header nav { display: none; }
-  .site-header { min-height: 4rem; }
+  .site-header { min-height: 4rem; position: static; }
   .wordmark img { height: 2.25rem; width: 6.35rem; }
   .hero { padding-bottom: 4.5rem; padding-top: 4.5rem; }
   h1 { font-size: clamp(2rem, 10vw, 3.4rem); }
@@ -141,5 +145,6 @@ footer { min-height: 8rem; }
 
 @media print {
   .site-header nav, .skip-link, .claims summary::after { display: none; }
+  .site-header { position: static; }
   article, details, .steps li { break-inside: avoid; }
 }

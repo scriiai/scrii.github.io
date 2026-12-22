@@ -74,7 +74,7 @@ h2 { font-size: clamp(2.5rem, 3.9vw, 4rem); line-height: 1.05; margin-bottom: 0;
 .example li { align-items: start; display: grid; grid-row: span 2; grid-template-rows: subgrid; row-gap: 0; }
 .example dl, .example dd { margin: 0; }
 .example dt { color: var(--muted); font-family: var(--sans); font-size: .8125rem; font-size-adjust: none; font-weight: 500; line-height: 1.4; margin-bottom: .25rem; }
-.example dd { font-size: 1.125rem; line-height: 1.5; }
+.example dd { font-size: 1.125rem; line-height: 1.5; text-wrap: balance; }
 .exchange { border-top: 1px solid var(--rule); display: grid; gap: 1.5rem; padding-top: 1.5rem; }
 .record-page { background: var(--sheet); border: 1px solid var(--rule); box-shadow: 0 .5rem 1.5rem rgb(30 30 28 / .08); padding: 2rem; }
 .record-page h4 { border-bottom: 2px solid var(--accent); font-size: 1.375rem; line-height: 1.2; margin: 0 0 1.5rem; padding-bottom: 1rem; }

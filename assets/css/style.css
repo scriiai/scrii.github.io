@@ -35,18 +35,14 @@ code { font-family: var(--mono); font-size: .9em; font-size-adjust: none; }
 .site-header { background: var(--canvas); border-bottom: 1px solid var(--rule); gap: 1rem 2rem; min-height: 5rem; position: sticky; top: 0; z-index: 1; }
 .wordmark img { height: 3rem; width: 8.47rem; object-fit: contain; }
 .site-header ul { display: flex; flex-wrap: wrap; gap: .25rem 1.75rem; justify-content: flex-end; list-style: none; margin: 0; padding: 0; }
-.site-header nav a { color: var(--ink); font-size: .875rem; font-weight: 500; text-decoration: none; }
+.site-header nav a { color: var(--ink); font-size: .9375rem; font-weight: 500; text-decoration: none; }
 .site-header nav a:hover { text-decoration: underline; }
 
 .section { padding-left: var(--gutter); padding-right: var(--gutter); max-width: 1440px; margin-left: auto; margin-right: auto; }
-.eyebrow, .label { font-size: .75rem; line-height: 1.2; margin: 0; }
-.eyebrow { align-items: center; display: flex; font-family: var(--sans); font-size-adjust: none; font-weight: 400; gap: .5rem; letter-spacing: 0; text-transform: uppercase; }
-.eyebrow span { background: currentColor; border-radius: 1px; display: block; height: .375rem; width: .375rem; }
-.accent { color: var(--accent); }
 h1, h2, h3, h4, p { margin-top: 0; }
 h1, h2, h3, h4 { font-weight: 500; letter-spacing: -.03em; }
 h1 { font-size: clamp(3.25rem, 4.45vw, 4rem); line-height: .95; margin-bottom: 0; text-wrap: balance; }
-h2 { font-size: clamp(2.5rem, 3.9vw, 4rem); line-height: 1.05; margin-bottom: 0; }
+h2 { font-size: clamp(2.5rem, 3.9vw, 4rem); line-height: 1.05; margin-bottom: 0; text-wrap: balance; }
 .display-subtitle { color: var(--muted); font-family: var(--serif); font-size: clamp(1.75rem, 2.5vw, 2.25rem); font-size-adjust: none; font-style: italic; line-height: 1.1; margin: 0; }
 
 .hero { padding-bottom: 6.25rem; padding-top: 6.25rem; text-align: center; }
@@ -55,90 +51,105 @@ h2 { font-size: clamp(2.5rem, 3.9vw, 4rem); line-height: 1.05; margin-bottom: 0;
 .intro > p:not(.display-subtitle) { font-size: 1.375rem; line-height: 1.5; margin: 0 auto; max-width: 34rem; text-wrap: balance; }
 .intro .display-subtitle { color: var(--ink); font-size: 1.375rem; font-size-adjust: inherit; line-height: 1.5; }
 
-.problem { border-bottom: 1px solid var(--rule); border-top: 1px solid var(--rule); display: grid; gap: 5rem; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); padding-bottom: 7.5rem; padding-top: 7.5rem; }
-.problem-copy, .answer { display: flex; flex-direction: column; gap: 2rem; }
-.problem-copy > p, .answer > p { font-size: 1.25rem; line-height: 1.6; margin: 0; max-width: 44rem; }
-.answer { background: var(--paper); border: 1px solid var(--rule); padding: 2.5rem; }
+.section:not(.hero) { padding-bottom: 7rem; padding-top: 7rem; position: relative; }
+/* The rule between two sections keeps to the page's margins. */
+.section:not(.hero)::before { background: var(--rule); content: ""; height: 1px; left: var(--gutter); position: absolute; right: var(--gutter); top: 0; }
+.section-heading { display: flex; flex-direction: column; gap: 1.25rem; margin-bottom: 3.5rem; }
+.section p { font-size: 1.1875rem; line-height: 1.6; margin: 0; }
+.section .lead { font-size: 1.375rem; line-height: 1.5; max-width: 46rem; text-wrap: pretty; }
+.section h3 { font-size: 1.5rem; line-height: 1.2; margin: 0; text-wrap: balance; }
+.section p + p { margin-top: 1rem; }
 
-.features, .steps-section, .rows-section, .example, .library { padding-bottom: 7.5rem; padding-top: 7.5rem; }
-.steps-section, .rows-section, .library, .rows-section + .features { border-top: 1px solid var(--rule); }
-.section-heading { display: flex; flex-direction: column; gap: 1rem; margin-bottom: 4rem; }
-.lead { font-size: 1.25rem; line-height: 1.6; margin: 0; max-width: 44rem; text-wrap: balance; }
+.opening { display: grid; gap: 2rem 5rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.section.opening p { font-size: 1.375rem; line-height: 1.55; margin: 0; }
 
-/* The example reads from left to right; the page between the two exchanges
-   is the one thing on the site drawn as a sheet of the record. */
-.example ol { display: grid; gap: 3rem; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr) minmax(0, 1fr); list-style: none; margin: 0 0 4rem; padding: 0; }
-.example h3 { font-size: 1.5rem; line-height: 1.2; margin: 0 0 1.5rem; }
-/* The titles share a row, so what stands under them starts on one line
-   where only one title wraps. */
-.example li { align-items: start; display: grid; grid-row: span 2; grid-template-rows: subgrid; row-gap: 0; }
-.example dl, .example dd { margin: 0; }
-.example dt { color: var(--muted); font-family: var(--sans); font-size: .8125rem; font-size-adjust: none; font-weight: 500; line-height: 1.4; margin-bottom: .25rem; }
-.example dd { font-size: 1.125rem; line-height: 1.5; text-wrap: balance; }
-.exchange { border-top: 1px solid var(--rule); display: grid; gap: 1.5rem; padding-top: 1.5rem; }
-.record-page { background: var(--sheet); border: 1px solid var(--rule); box-shadow: 0 .5rem 1.5rem rgb(30 30 28 / .08); padding: 2rem; }
-.record-page h4 { border-bottom: 2px solid var(--accent); font-size: 1.375rem; line-height: 1.2; margin: 0 0 1.5rem; padding-bottom: 1rem; }
-.record-page dl { display: grid; gap: 1.25rem; }
+/* A title on the left and its text on the right. */
+.aside, .rows article { display: grid; gap: .75rem 4rem; grid-template-columns: minmax(0, 24rem) minmax(0, 1fr); }
+.aside > div:last-child, .rows article > div { max-width: 42rem; }
+.aside { margin-top: 5rem; }
+.aside h3 + p { margin-top: .75rem; }
+.rows article { align-items: baseline; border-top: 1px solid var(--rule); padding: 1.75rem 0; }
+.rows article:last-child { padding-bottom: 0; }
 
-.library ol { display: grid; gap: 2rem; grid-template-columns: repeat(5, minmax(0, 1fr)); list-style: none; margin: 0; padding: 0; }
-.library svg { display: block; margin-bottom: 1.5rem; width: 100%; }
-.library rect { fill: var(--sheet); stroke: var(--ink); stroke-width: 1.25; }
-.library .cover { fill: var(--ink); }
-.library .one { fill: var(--accent); }
-.library .writing { stroke: var(--sheet); stroke-width: 2; }
-.library p { font-size: 1.125rem; line-height: 1.4; margin: 0; text-align: center; text-wrap: balance; }
+/* The three steps hang from one line, which joins their numbers. */
+.connected { counter-reset: step; display: grid; gap: 3rem; grid-template-columns: repeat(3, minmax(0, 1fr)); list-style: none; margin: 0; padding: 0; }
+.connected li { counter-increment: step; position: relative; }
+.connected li::before { align-items: center; background: var(--canvas); border: 2px solid var(--accent); border-radius: 50%; box-sizing: border-box; color: var(--accent); content: counter(step); display: flex; font: 500 1.25rem/1 var(--sans); font-size-adjust: none; height: 3rem; justify-content: center; margin-bottom: 1.5rem; position: relative; width: 3rem; }
+.connected li:not(:last-child)::after { background: var(--accent); content: ""; height: 2px; left: 3rem; position: absolute; right: -3rem; top: calc(1.5rem - 1px); }
+.connected h3 { margin-bottom: .75rem; }
 
-.feature-grid { border-left: 1px solid var(--rule); border-top: 1px solid var(--rule); display: grid; grid-template-columns: repeat(3, 1fr); }
-.feature-grid article, .feature-grid details { border-bottom: 1px solid var(--rule); border-right: 1px solid var(--rule); }
-.feature-grid article { padding: 2.5rem 1.5rem; }
-.feature-grid h3, .feature-grid h4 { font-size: 1.75rem; line-height: 1.2; margin: 0 0 1.25rem; }
-.feature-grid article > p:last-child { font-size: .875rem; line-height: 1.65; margin-bottom: 0; }
+.levels { display: grid; gap: 1.5rem; grid-template-columns: repeat(5, minmax(0, 1fr)); list-style: none; margin: 0; padding: 0; }
+.levels li { display: flex; flex-direction: column; justify-content: flex-end; }
+.levels svg { height: 12rem; margin-bottom: 1rem; width: 100%; }
+.levels p { line-height: 1.35; text-align: center; text-wrap: balance; }
+svg text { font-family: var(--serif); font-size-adjust: none; }
 
-.pairs, .claims { grid-template-columns: repeat(2, 1fr); }
-.claim-group + .claim-group { margin-top: 6rem; }
-.group-heading { align-items: baseline; display: grid; gap: .75rem 2rem; grid-template-columns: minmax(0, 27rem) minmax(0, 1fr); margin-bottom: 2rem; }
-.group-heading h3 { font-size: clamp(1.75rem, 2.5vw, 2.25rem); line-height: 1.15; margin: 0; text-wrap: balance; }
-.group-heading p { font-size: 1.125rem; line-height: 1.6; margin: 0; max-width: 40rem; }
-.claims details:last-child:nth-child(odd) { grid-column: 1 / -1; }
-.claims summary { cursor: pointer; display: block; list-style: none; padding: 2.5rem 4rem 2.5rem 1.5rem; position: relative; }
-.claims summary::-webkit-details-marker { display: none; }
-/* The toggle is a ring with a plus or a minus drawn in it, so its strokes
-   are crisp and as thick as set here; hovering the card fills the ring. */
-.claims summary { --bar: var(--accent); --fill: transparent; --upright: .75rem; }
-.claims details[open] summary { --upright: 0rem; }
-.claims summary::after { background: linear-gradient(var(--bar), var(--bar)) center / .75rem 2px no-repeat, linear-gradient(var(--bar), var(--bar)) center / 2px var(--upright) no-repeat, var(--fill); border: 2px solid var(--accent); border-radius: 50%; content: ""; height: 1.75rem; position: absolute; right: 1.5rem; top: 2.025rem; width: 1.75rem; }
-.claims summary:hover { --bar: var(--canvas); --fill: var(--accent); background: var(--paper); }
-.claims .label { color: var(--muted); display: block; font-family: var(--mono); font-size: .6875rem; font-size-adjust: none; text-transform: uppercase; }
-.claims h4 { font-size: 1.5rem; margin: 1.25rem 0; }
-.claims .line { display: block; font-size: 1rem; line-height: 1.55; }
-.claims details > p { border-top: 1px solid var(--rule); font-size: .9375rem; line-height: 1.65; margin: 0 1.5rem; padding: 1.5rem 0 2.5rem; }
+.tree { font-size: 1.0625rem; line-height: 1.45; list-style: none; margin: 0; padding: 0; }
+.tree li { align-items: baseline; border-top: 1px solid var(--rule); display: grid; gap: 0 1.5rem; grid-template-columns: minmax(0, 18rem) minmax(0, 1fr); padding: .4rem 0; }
+.tree li:last-child { border-bottom: 1px solid var(--rule); }
+.tree code { font-size: .875rem; padding-left: calc(var(--depth) * 1.125rem); white-space: nowrap; }
 
-.steps { border-top: 1px solid var(--rule); counter-reset: step; list-style: none; margin: 0; padding: 0; }
-.steps li { align-items: baseline; border-bottom: 1px solid var(--rule); counter-increment: step; display: grid; gap: .5rem 2rem; grid-template-columns: 3rem minmax(0, 24rem) minmax(0, 1fr); padding: 2rem 0; }
-.steps li::before { color: var(--accent); content: counter(step, decimal-leading-zero); font: .875rem var(--mono); }
-.steps h3, .rows h3 { font-size: 1.5rem; line-height: 1.2; margin: 0; }
-.steps p, .rows p { font-size: 1rem; line-height: 1.65; margin: 0; max-width: 40rem; }
+.team-columns { align-items: center; display: grid; gap: 3rem 5rem; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); }
+.team figure { margin: 0; text-align: center; }
+.shelves { display: grid; gap: 2rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.shelves svg { display: block; margin-bottom: .75rem; width: 100%; }
+.team figcaption { font-size: 1.1875rem; font-style: italic; margin-top: 1.25rem; }
 
-.rows { border-top: 1px solid var(--rule); }
-.rows article { align-items: baseline; border-bottom: 1px solid var(--rule); display: grid; gap: .75rem 2rem; grid-template-columns: minmax(0, 27rem) minmax(0, 1fr); padding: 2rem 0; }
+/* The panels stand side by side like books: a closed one shows its title as
+   on a spine, read from the top down, and the open one takes the room left.
+   A closed summary covers its whole panel, so all of the spine is the target. */
+.accordion { border: 1px solid var(--rule); display: flex; min-height: 26rem; }
+.accordion details { flex: 0 0 4.5rem; min-width: 0; position: relative; }
+.accordion details + details { border-left: 1px solid var(--rule); }
+.accordion details[open] { background: var(--sheet); flex: 1 1 0; }
+.accordion:not(:has([open])) details { flex: 1 1 4.5rem; }
+.accordion summary { cursor: pointer; list-style: none; }
+.accordion summary::-webkit-details-marker { display: none; }
+.accordion summary:focus-visible { outline-offset: -4px; }
+.accordion details:not([open]) summary { align-items: center; display: flex; inset: 0; padding: 1.75rem 0; position: absolute; writing-mode: vertical-rl; }
+.accordion details:not([open]) summary:hover { background: var(--paper); }
+.accordion details:not([open]) h3 { font-size: 1.25rem; white-space: nowrap; }
+.accordion details::before { background: var(--accent); content: ""; height: 4px; left: 0; pointer-events: none; position: absolute; right: 0; top: 0; z-index: 1; }
+.accordion details:not([open])::before { opacity: .35; }
+.accordion details[open] summary { padding: 2.25rem 2.5rem 0; }
+.accordion details[open] h3 { font-size: 1.875rem; }
+.panel { max-width: 46rem; padding: 1.25rem 2.5rem 2.5rem; }
+.section .panel p { font-size: 1.3125rem; }
 
-.closing { align-items: center; background: var(--paper); border-bottom: 1px solid var(--rule); border-top: 1px solid var(--rule); display: flex; flex-direction: column; gap: 2rem; max-width: none; padding-bottom: 8rem; padding-top: 8rem; text-align: center; }
-.closing .glyph { height: 2.5rem; width: 2.5rem; }
-.closing .display-subtitle { color: var(--ink); line-height: 1.25; max-width: 50rem; }
+.case-grid { display: grid; gap: 3rem; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.case-grid article { border-top: 2px solid var(--accent); padding-top: 1.25rem; }
+.case-grid h3 { margin-bottom: .75rem; }
+.section .field { color: var(--muted); font-size: 1.0625rem; font-style: italic; line-height: 1.3; margin-bottom: .5rem; }
 
-footer { min-height: 8rem; }
+footer { border-top: 1px solid var(--rule); min-height: 8rem; }
+
+@media (max-width: 1000px) {
+  .site-header ul { column-gap: 1.25rem; }
+  .levels { gap: 0; grid-template-columns: 1fr; }
+  .levels li { align-items: center; display: grid; gap: 1.5rem; grid-template-columns: 9rem minmax(0, 1fr); }
+  .levels svg { height: 9rem; margin: 0; }
+  .levels p { text-align: left; }
+  .aside, .rows article, .team-columns, .opening { grid-template-columns: 1fr; }
+  .aside { gap: 1.5rem; }
+  .case-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  /* Too narrow for spines: the panels stack, and each title is a row. */
+  .accordion { display: block; min-height: 0; }
+  .accordion details + details { border-left: 0; border-top: 1px solid var(--rule); }
+  .accordion details:not([open]) summary { padding: 1.25rem 1.5rem; position: relative; writing-mode: horizontal-tb; }
+  .accordion details:not([open]) h3 { font-size: 1.375rem; white-space: normal; }
+  .accordion details[open] summary { padding: 1.5rem 1.5rem 0; position: relative; }
+  .accordion details[open] h3 { font-size: 1.5rem; }
+  .accordion details::before { bottom: 0; height: auto; right: auto; width: 4px; }
+  .panel { padding: 1rem 1.5rem 2rem; }
+}
 
 @media (max-width: 900px) {
-  .problem { gap: 3rem; grid-template-columns: 1fr; }
-  .feature-grid { grid-template-columns: 1fr; }
-  .steps li { grid-template-columns: 3rem minmax(0, 1fr); }
-  .steps li p { grid-column: 2; }
-  .rows article, .group-heading, .example ol { grid-template-columns: 1fr; }
-  .example li { display: block; }
-  .library ol { gap: 1.5rem; grid-template-columns: 1fr; }
-  .library li { align-items: end; display: grid; gap: 1.5rem; grid-template-columns: 8rem minmax(0, 1fr); }
-  .library svg { margin: 0; }
-  .library p { text-align: left; }
+  /* The steps go down the page, and so does the line that joins them. */
+  .connected { gap: 2.5rem; grid-template-columns: 1fr; }
+  .connected li { padding-left: 4.5rem; }
+  .connected li::before { left: 0; margin: 0; position: absolute; top: 0; }
+  .connected li:not(:last-child)::after { bottom: -2.5rem; height: auto; left: calc(1.5rem - 1px); right: auto; top: 3rem; width: 2px; }
+  .connected h3 { padding-top: .6rem; }
 }
 
 @media (max-width: 600px) {
@@ -149,19 +160,18 @@ footer { min-height: 8rem; }
   .wordmark img { height: 2.25rem; width: 6.35rem; }
   .hero { padding-bottom: 4.5rem; padding-top: 4.5rem; }
   h1 { font-size: clamp(2rem, 10vw, 3.4rem); }
-  .intro > p:not(.display-subtitle) { font-size: 1.125rem; }
-  .intro .display-subtitle { font-size: 1.125rem; }
+  .intro > p:not(.display-subtitle), .intro .display-subtitle { font-size: 1.1875rem; }
   h2 { font-size: clamp(2.25rem, 11vw, 3rem); }
-  .problem, .features, .steps-section, .rows-section, .example, .library { padding-bottom: 4.5rem; padding-top: 4.5rem; }
-  .problem-copy > p, .answer > p, .lead { font-size: 1rem; }
-  .answer { padding: 1.5rem; }
+  .section:not(.hero) { padding-bottom: 4.5rem; padding-top: 4.5rem; }
+  .section p { font-size: 1.125rem; }
+  .section .lead, .section.opening p, .section .panel p { font-size: 1.1875rem; }
   .section-heading { margin-bottom: 2.5rem; }
-  .claim-group + .claim-group { margin-top: 4rem; }
-  .feature-grid article { padding: 2rem 1.5rem; }
-  .claims summary { padding: 2rem 3.5rem 2rem 1.5rem; }
-  .claims summary::after { top: 1.525rem; }
-  .closing { padding-bottom: 5rem; padding-top: 5rem; }
-  .closing .display-subtitle { font-size: 1.5rem; }
+  .aside { margin-top: 3.5rem; }
+  .case-grid { gap: 2.25rem; grid-template-columns: 1fr; }
+  .tree li { gap: .125rem; grid-template-columns: 1fr; padding: .6rem 0; }
+  .tree code { padding-left: 0; white-space: normal; }
+  .tree li { padding-left: calc(var(--depth) * .75rem); }
+  .shelves { gap: 1rem; }
   footer { min-height: 6rem; }
 }
 
@@ -169,13 +179,12 @@ footer { min-height: 8rem; }
   html { scroll-behavior: auto; }
 }
 
-@media (forced-colors: active) {
-  .claims summary::after { background: none; content: "+"; display: grid; font: 1.25rem/1 var(--mono); place-items: center; }
-  .claims details[open] summary::after { content: "\2212"; }
-}
-
 @media print {
-  .site-header nav, .skip-link, .claims summary::after { display: none; }
+  .site-header nav, .skip-link { display: none; }
   .site-header { position: static; }
-  article, details, .steps li, .example li, .library ol { break-inside: avoid; }
+  article, details, .connected li, .levels, figure { break-inside: avoid; }
+  /* On paper every panel is open, one under another. */
+  .accordion { display: block; }
+  .accordion details::details-content { content-visibility: visible; display: block; }
+  .accordion details:not([open]) summary { padding: 1.5rem 2.5rem 0; position: static; writing-mode: horizontal-tb; }
 }

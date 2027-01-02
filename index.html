@@ -23,7 +23,6 @@
         <li><a href="#what-a-session-does">A session</a></li>
         <li><a href="#arranged-like-a-library">The record</a></li>
         <li><a href="#for-the-whole-team">The team</a></li>
-        <li><a href="#what-scriitor-doesnt-do">Limits</a></li>
         <li><a href="#use-cases">Use cases</a></li>
         <li><a href="#before-you-start">Questions</a></li>
       </ul>
@@ -36,7 +35,7 @@
         <h1>The session ends.<br />The record stays.</h1>
         <div class="intro">
           <p>
-            Scriitor records what your AI&nbsp;agents did, and why, in a git repository you own.
+            Scriitor records what your AI&nbsp;agents did, and why, in a git repository your team owns.
           </p>
           <p class="display-subtitle">
             Every session starts from it.<br />
@@ -51,11 +50,12 @@
     <section class="opening section" aria-label="What Scriitor does">
       <p>
         Your agents write the record themselves, as they work: what they did, what was decided and why, and what is still open.
-        A new session reads it before anything else, so the work can stop, resume and change hands.
+        Scriitor adapts to any kind of work, whether you follow a development method or a process of your own.
       </p>
       <p>
-        The record is plain text, and its repository is separate from your products, so one record can describe several of them.
-        Scriitor comes as a skill that your agents follow and a small command-line tool, <code>scrii</code>.
+        A session is one conversation with an agent.
+        A new one starts from the plan, the newest page and the memory, however long the project has run.
+        The work can stop, resume and change hands, and the same record continues when the method or the team changes.
       </p>
     </section>
 
@@ -65,6 +65,7 @@
         <p class="lead">
           What an agent learns in a session is gone when the session ends, unless it was written down.
           With Scriitor, that’s the agent’s job.
+          Scriitor is a skill, written instructions that the agent follows, and a small command-line tool, <code>scrii</code>.
         </p>
       </div>
       <ol class="connected">
@@ -93,9 +94,9 @@
         <h3>A session stops halfway.</h3>
         <div>
           <p>
-            The agent ends each unit of work by committing what it changed, then writing a page and committing that too.
-            So the record holds every unit that was finished, the last of them in the newest page of the chapter.
-            The next session, yours or a colleague’s, starts from the chapter’s plan, that page and the memory.
+            The agent ends each unit of work by committing what it changed in your product, then writing a page and committing that too.
+            The record holds every unit that was finished, the last of them in the newest page of the chapter.
+            The next session, yours or a colleague’s, starts from there.
             At most, the unit in progress is lost, and no other line of work is touched.
           </p>
         </div>
@@ -110,72 +111,51 @@
         <li>
           <svg viewBox="0 0 180 180" aria-hidden="true" fill="none" stroke-linejoin="round"><path d="M54.4 159.7L133 169.4L161.6 163.9L83.1 154.2Z" fill="rgb(30 30 28 / .12)" /><path d="M54 46.6L132.6 56.2L133.2 55.8L54.6 46.2Z" fill="#fffdf9" stroke="#1e1e1c" stroke-width="1.5" /><path d="M132.6 169.6L132.6 56.2L133.2 55.8L133.2 169.3Z" fill="#fffdf9" stroke="#1e1e1c" stroke-width="1.5" /><path d="M54 160L132.6 169.6L132.6 56.2L54 46.6Z" fill="#fffdf9" stroke="#1e1e1c" stroke-width="1.5" /><g transform="matrix(0.9135 0.1121 0 0.9613 54 46.6)"><path d="M12 22H50" stroke="#ad6a0c" stroke-width="5" stroke-opacity="1" /><path d="M12 44H74M12 54H70M12 64H74M12 74H52M12 90H74M12 100H62" stroke="#1e1e1c" stroke-width="2" stroke-opacity="0.45" /></g></svg>
           <p>
-            Each unit of work is a page.
+            A page records one unit of work: what was done, and why.
           </p>
         </li>
         <li>
           <svg viewBox="0 0 180 180" aria-hidden="true" fill="none" stroke-linejoin="round"><path d="M55.3 155.5L135.7 165.3L160.5 160.5L80.1 150.7Z" fill="rgb(30 30 28 / .12)" /><path d="M48 46.6L128.4 56.4L135.7 51.9L55.3 42Z" fill="#fffdf9" stroke="#1e1e1c" stroke-width="1.5" /><path d="M128.4 169.9L128.4 56.4L135.7 51.9L135.7 165.3Z" fill="#fffdf9" stroke="#1e1e1c" stroke-width="1.5" /><path d="M48 160L128.4 169.9L128.4 56.4L48 46.6Z" fill="#fffdf9" stroke="#1e1e1c" stroke-width="1.5" /><path d="M129.6 169.1L129.6 55.7" stroke="#a8a196" stroke-width="0.7" /><path d="M49.2 45.8L129.6 55.7" stroke="#a8a196" stroke-width="0.5" /><path d="M130.8 168.4L130.8 54.9" stroke="#a8a196" stroke-width="0.7" /><path d="M50.4 45.1L130.8 54.9" stroke="#a8a196" stroke-width="0.5" /><path d="M132.1 167.6L132.1 54.2" stroke="#a8a196" stroke-width="0.7" /><path d="M51.7 44.3L132.1 54.2" stroke="#a8a196" stroke-width="0.5" /><path d="M133.3 166.8L133.3 53.4" stroke="#a8a196" stroke-width="0.7" /><path d="M52.9 43.5L133.3 53.4" stroke="#a8a196" stroke-width="0.5" /><path d="M134.5 166.1L134.5 52.7" stroke="#a8a196" stroke-width="0.7" /><path d="M54.1 42.8L134.5 52.7" stroke="#a8a196" stroke-width="0.5" /><g transform="matrix(0.9135 0.1121 0 0.9613 48 46.6)"><text x="44" y="49.6" font-size="19" font-weight="500" text-anchor="middle" fill="#1e1e1c">Chapter</text><text x="44" y="77.9" font-size="32.3" font-weight="500" text-anchor="middle" fill="#1e1e1c">2</text><path d="M12.3 86.1H75.7" stroke="#ad6a0c" stroke-width="2" stroke-opacity="1" /><path d="M12.3 95.6H75.7M12.3 103.8H54.6" stroke="#1e1e1c" stroke-width="1.6" stroke-opacity="0.45" /></g></svg>
           <p>
-            Each line of work is a chapter.
+            Pages make a chapter: one line of work, from its plan to its summary.
           </p>
         </li>
         <li>
           <svg viewBox="0 0 220 180" aria-hidden="true" fill="none" stroke-linejoin="round"><path d="M9.7 145.7L63.6 152.3L88.4 147.6L34.5 140.9Z" fill="rgb(30 30 28 / .12)" /><path d="M6 67.3L59.9 73.9L63.6 71.6L9.7 65Z" fill="#fffdf9" stroke="#1e1e1c" stroke-width="1.5" /><path d="M59.9 154.6L59.9 73.9L63.6 71.6L63.6 152.3Z" fill="#fffdf9" stroke="#1e1e1c" stroke-width="1.5" /><path d="M6 148L59.9 154.6L59.9 73.9L6 67.3Z" fill="#fffdf9" stroke="#1e1e1c" stroke-width="1.5" /><path d="M61.1 153.9L61.1 73.1" stroke="#a8a196" stroke-width="0.7" /><path d="M7.2 66.5L61.1 73.1" stroke="#a8a196" stroke-width="0.5" /><path d="M62.3 153.1L62.3 72.4" stroke="#a8a196" stroke-width="0.7" /><path d="M8.4 65.7L62.3 72.4" stroke="#a8a196" stroke-width="0.5" /><g transform="matrix(0.9135 0.1121 0 0.9613 6 67.3)"><text x="29.5" y="35.3" font-size="13" font-weight="500" text-anchor="middle" fill="#1e1e1c">Chapter</text><text x="29.5" y="55.4" font-size="22.1" font-weight="500" text-anchor="middle" fill="#1e1e1c">1</text><path d="M8.3 61.3H50.7" stroke="#ad6a0c" stroke-width="2" stroke-opacity="1" /><path d="M8.3 68H50.7M8.3 73.9H36.6" stroke="#1e1e1c" stroke-width="1.6" stroke-opacity="0.45" /></g><path d="M74.5 151L128.4 157.6L153.3 152.8L99.4 146.2Z" fill="rgb(30 30 28 / .12)" /><path d="M67.2 74.8L121.1 81.4L128.4 76.8L74.5 70.2Z" fill="#fffdf9" stroke="#1e1e1c" stroke-width="1.5" /><path d="M121.1 162.1L121.1 81.4L128.4 76.8L128.4 157.6Z" fill="#fffdf9" stroke="#1e1e1c" stroke-width="1.5" /><path d="M67.2 155.5L121.1 162.1L121.1 81.4L67.2 74.8Z" fill="#fffdf9" stroke="#1e1e1c" stroke-width="1.5" /><path d="M122.3 161.4L122.3 80.6" stroke="#a8a196" stroke-width="0.7" /><path d="M68.4 74L122.3 80.6" stroke="#a8a196" stroke-width="0.5" /><path d="M123.5 160.6L123.5 79.9" stroke="#a8a196" stroke-width="0.7" /><path d="M69.6 73.3L123.5 79.9" stroke="#a8a196" stroke-width="0.5" /><path d="M124.8 159.9L124.8 79.1" stroke="#a8a196" stroke-width="0.7" /><path d="M70.9 72.5L124.8 79.1" stroke="#a8a196" stroke-width="0.5" /><path d="M126 159.1L126 78.4" stroke="#a8a196" stroke-width="0.7" /><path d="M72.1 71.7L126 78.4" stroke="#a8a196" stroke-width="0.5" /><path d="M127.2 158.3L127.2 77.6" stroke="#a8a196" stroke-width="0.7" /><path d="M73.3 71L127.2 77.6" stroke="#a8a196" stroke-width="0.5" /><g transform="matrix(0.9135 0.1121 0 0.9613 67.2 74.8)"><text x="29.5" y="35.3" font-size="13" font-weight="500" text-anchor="middle" fill="#1e1e1c">Chapter</text><text x="29.5" y="55.4" font-size="22.1" font-weight="500" text-anchor="middle" fill="#1e1e1c">2</text><path d="M8.3 61.3H50.7" stroke="#ad6a0c" stroke-width="2" stroke-opacity="1" /><path d="M8.3 68H50.7M8.3 73.9H36.6" stroke="#1e1e1c" stroke-width="1.6" stroke-opacity="0.45" /></g><path d="M133.3 160L187.2 166.6L212 161.8L158.1 155.2Z" fill="rgb(30 30 28 / .12)" /><path d="M128.4 82.3L182.3 88.9L187.2 85.9L133.3 79.3Z" fill="#fffdf9" stroke="#1e1e1c" stroke-width="1.5" /><path d="M182.3 169.6L182.3 88.9L187.2 85.9L187.2 166.6Z" fill="#fffdf9" stroke="#1e1e1c" stroke-width="1.5" /><path d="M128.4 163L182.3 169.6L182.3 88.9L128.4 82.3Z" fill="#fffdf9" stroke="#1e1e1c" stroke-width="1.5" /><path d="M183.5 168.9L183.5 88.1" stroke="#a8a196" stroke-width="0.7" /><path d="M129.6 81.5L183.5 88.1" stroke="#a8a196" stroke-width="0.5" /><path d="M184.8 168.1L184.8 87.4" stroke="#a8a196" stroke-width="0.7" /><path d="M130.9 80.8L184.8 87.4" stroke="#a8a196" stroke-width="0.5" /><path d="M186 167.4L186 86.6" stroke="#a8a196" stroke-width="0.7" /><path d="M132.1 80L186 86.6" stroke="#a8a196" stroke-width="0.5" /><g transform="matrix(0.9135 0.1121 0 0.9613 128.4 82.3)"><text x="29.5" y="35.3" font-size="13" font-weight="500" text-anchor="middle" fill="#1e1e1c">Chapter</text><text x="29.5" y="55.4" font-size="22.1" font-weight="500" text-anchor="middle" fill="#1e1e1c">3</text><path d="M8.3 61.3H50.7" stroke="#ad6a0c" stroke-width="2" stroke-opacity="1" /><path d="M8.3 68H50.7M8.3 73.9H36.6" stroke="#1e1e1c" stroke-width="1.6" stroke-opacity="0.45" /></g></svg>
           <p>
-            Each body of work is a story.
+            Chapters make a story: one part of the project, such as its requirements or its manual.
           </p>
         </li>
         <li>
           <svg viewBox="0 0 180 180" aria-hidden="true" fill="none" stroke-linejoin="round"><path d="M45.2 161.1L128.1 145.7L134.1 137.3L51.2 152.7Z" fill="rgb(30 30 28 / .12)" /><path d="M47.2 44.7L130.1 29.3L128.1 28.5L45.2 43.9Z" fill="#ad6a0c" stroke="#1e1e1c" stroke-width="1.5" /><path d="M47.2 161.9L47.2 44.7L45.2 43.9L45.2 161.1Z" fill="#ad6a0c" stroke="#1e1e1c" stroke-width="1.5" /><path d="M47.2 161.9L130.1 146.5L130.1 29.3L47.2 44.7Z" fill="#ad6a0c" stroke="#1e1e1c" stroke-width="1.5" /><path d="M62.9 53.2L139.6 39L126.8 33.7L50.1 48Z" fill="#fffdf9" stroke="#1e1e1c" stroke-width="1.5" /><path d="M62.9 163.8L62.9 53.2L50.1 48L50.1 158.5Z" fill="#fffdf9" stroke="#1e1e1c" stroke-width="1.5" /><path d="M62.9 163.8L139.6 149.5L139.6 39L62.9 53.2Z" fill="#fffdf9" stroke="#1e1e1c" stroke-width="1.5" /><path d="M59.7 51.9L136.4 37.7" stroke="#1e1e1c" stroke-width="0.6" /><path d="M56.5 50.6L133.2 36.3" stroke="#1e1e1c" stroke-width="0.6" /><path d="M53.3 49.3L130 35" stroke="#1e1e1c" stroke-width="0.6" /><path d="M62 50.7L64.9 50.2L48.1 43.3L45.2 43.9Z" fill="#74430a" stroke="#1e1e1c" stroke-width="1.5" /><path d="M62 168L62 50.7L45.2 43.9L45.2 161.1Z" fill="#74430a" stroke="#1e1e1c" stroke-width="1.5" /><path d="M62 168L64.9 167.5L64.9 50.2L62 50.7Z" fill="#74430a" stroke="#1e1e1c" stroke-width="1.5" /><path d="M62 50.7L144.9 35.3L142.9 34.5L60 49.9Z" fill="#ad6a0c" stroke="#1e1e1c" stroke-width="1.5" /><path d="M62 168L62 50.7L60 49.9L60 167.2Z" fill="#74430a" stroke="#1e1e1c" stroke-width="1.5" /><path d="M62 168L144.9 152.6L144.9 35.3L62 50.7Z" fill="#ad6a0c" stroke="#1e1e1c" stroke-width="1.5" /><path d="M62 154.5L45.2 147.7" stroke="#efc47c" stroke-width="2" /><path d="M62 64.2L45.2 57.3" stroke="#efc47c" stroke-width="2" /><g transform="matrix(0.8290 -0.1541 0 0.9613 62 50.7)"><path d="M20 26H88V72H20Z" fill="#fffdf9" stroke="#1e1e1c" stroke-width="1.5" /><text x="54" y="46" font-size="14" font-weight="500" text-anchor="middle" fill="#1e1e1c">Your</text><text x="54" y="62" font-size="14" font-weight="500" text-anchor="middle" fill="#1e1e1c">project</text><path d="M9 1V121" stroke="#1e1e1c" stroke-opacity=".5" /></g></svg>
           <p>
-            Each project is a volume.
+            Stories make a volume: the book of one project.
           </p>
         </li>
         <li>
           <svg viewBox="0 0 180 180" aria-hidden="true" fill="none" stroke-linejoin="round"><path d="M2.5 152.9L152 163.1L165.5 148.2L16.1 137.9Z" fill="#fffdf9" stroke="#1e1e1c" stroke-width="1.5" /><path d="M152 169.9L152 163.1L165.5 148.2L165.5 154.9Z" fill="#f3dcb0" stroke="#1e1e1c" stroke-width="1.5" /><path d="M2.5 159.6L152 169.9L152 163.1L2.5 152.9Z" fill="#f1e3ca" stroke="#1e1e1c" stroke-width="1.5" /><path d="M13.7 73.1L28.3 74.1L38.9 62.3L24.3 61.3Z" fill="#efc47c" stroke="#1e1e1c" stroke-width="1.5" /><path d="M28.3 152.9L28.3 74.1L38.9 62.3L38.9 141.2Z" fill="#efc47c" stroke="#1e1e1c" stroke-width="1.5" /><path d="M13.7 151.9L28.3 152.9L28.3 74.1L13.7 73.1Z" fill="#efc47c" stroke="#1e1e1c" stroke-width="1.5" /><path d="M16.9 72.5L26.6 73.1L36.5 62.2L26.8 61.5Z" fill="#fffdf9" stroke="#1e1e1c" stroke-width="0.7" /><g transform="matrix(0.9703 0.0667 0 0.9613 13.7 73.1)"><path d="M2 70H13" stroke="#74430a" stroke-width="2" stroke-opacity="1" /><path d="M2 12H13" stroke="#74430a" stroke-width="2" stroke-opacity="1" /></g><path d="M28.3 58.7L49.6 60.2L60.2 48.4L38.9 47Z" fill="#74430a" stroke="#1e1e1c" stroke-width="1.5" /><path d="M49.6 154.4L49.6 60.2L60.2 48.4L60.2 142.6Z" fill="#74430a" stroke="#1e1e1c" stroke-width="1.5" /><path d="M28.3 152.9L49.6 154.4L49.6 60.2L28.3 58.7Z" fill="#74430a" stroke="#1e1e1c" stroke-width="1.5" /><path d="M31.4 58.1L47.9 59.2L57.8 48.3L41.3 47.1Z" fill="#fffdf9" stroke="#1e1e1c" stroke-width="0.7" /><g transform="matrix(0.9703 0.0667 0 0.9613 28.3 58.7)"><path d="M2 86H20" stroke="#efc47c" stroke-width="2" stroke-opacity="1" /><path d="M2 12H20" stroke="#efc47c" stroke-width="2" stroke-opacity="1" /></g><path d="M49.6 87.1L62.2 88L72.9 76.2L60.2 75.3Z" fill="#f3dcb0" stroke="#1e1e1c" stroke-width="1.5" /><path d="M62.2 155.3L62.2 88L72.9 76.2L72.9 143.5Z" fill="#f3dcb0" stroke="#1e1e1c" stroke-width="1.5" /><path d="M49.6 154.4L62.2 155.3L62.2 88L49.6 87.1Z" fill="#f3dcb0" stroke="#1e1e1c" stroke-width="1.5" /><path d="M52.8 86.5L60.5 87L70.4 76L62.7 75.5Z" fill="#fffdf9" stroke="#1e1e1c" stroke-width="0.7" /><g transform="matrix(0.9703 0.0667 0 0.9613 49.6 87.1)"><path d="M2 58H11" stroke="#74430a" stroke-width="2" stroke-opacity="1" /><path d="M2 12H11" stroke="#74430a" stroke-width="2" stroke-opacity="1" /></g><path d="M62.2 53.4L86.5 55L97.1 43.3L72.9 41.6Z" fill="#ad6a0c" stroke="#1e1e1c" stroke-width="1.5" /><path d="M86.5 156.9L86.5 55L97.1 43.3L97.1 145.2Z" fill="#ad6a0c" stroke="#1e1e1c" stroke-width="1.5" /><path d="M62.2 155.3L86.5 156.9L86.5 55L62.2 53.4Z" fill="#ad6a0c" stroke="#1e1e1c" stroke-width="1.5" /><path d="M65.4 52.7L84.8 54.1L94.7 43.1L75.3 41.8Z" fill="#fffdf9" stroke="#1e1e1c" stroke-width="0.7" /><g transform="matrix(0.9703 0.0667 0 0.9613 62.2 53.4)"><path d="M2 94H23" stroke="#efc47c" stroke-width="2" stroke-opacity="1" /><path d="M5.0 10h6v22l-3 -4l-3 4Z" fill="#fffdf9" /><path d="M14.0 10h6v22l-3 -4l-3 4Z" fill="#fffdf9" /></g><path d="M86.5 82L103.9 83.2L114.6 71.4L97.1 70.2Z" fill="#e3a94e" stroke="#1e1e1c" stroke-width="1.5" /><path d="M103.9 158.1L103.9 83.2L114.6 71.4L114.6 146.4Z" fill="#e3a94e" stroke="#1e1e1c" stroke-width="1.5" /><path d="M86.5 156.9L103.9 158.1L103.9 83.2L86.5 82Z" fill="#e3a94e" stroke="#1e1e1c" stroke-width="1.5" /><path d="M89.6 81.3L102.2 82.2L112.2 71.2L99.5 70.4Z" fill="#fffdf9" stroke="#1e1e1c" stroke-width="0.7" /><g transform="matrix(0.9703 0.0667 0 0.9613 86.5 82)"><path d="M2 66H16" stroke="#74430a" stroke-width="2" stroke-opacity="1" /><path d="M2 12H16" stroke="#74430a" stroke-width="2" stroke-opacity="1" /></g><path d="M103.9 69.7L117.5 70.6L128.2 58.9L114.6 57.9Z" fill="#f3dcb0" stroke="#1e1e1c" stroke-width="1.5" /><path d="M117.5 159.1L117.5 70.6L128.2 58.9L128.2 147.3Z" fill="#f3dcb0" stroke="#1e1e1c" stroke-width="1.5" /><path d="M103.9 158.1L117.5 159.1L117.5 70.6L103.9 69.7Z" fill="#f3dcb0" stroke="#1e1e1c" stroke-width="1.5" /><path d="M107.1 69.1L115.8 69.7L125.7 58.7L117 58.1Z" fill="#fffdf9" stroke="#1e1e1c" stroke-width="0.7" /><g transform="matrix(0.9703 0.0667 0 0.9613 103.9 69.7)"><path d="M2 80H12" stroke="#74430a" stroke-width="2" stroke-opacity="1" /><path d="M2 12H12" stroke="#74430a" stroke-width="2" stroke-opacity="1" /></g><path d="M117.5 76.4L140.8 78L151.5 66.2L128.2 64.6Z" fill="#efc47c" stroke="#1e1e1c" stroke-width="1.5" /><path d="M140.8 160.7L140.8 78L151.5 66.2L151.5 148.9Z" fill="#efc47c" stroke="#1e1e1c" stroke-width="1.5" /><path d="M117.5 159.1L140.8 160.7L140.8 78L117.5 76.4Z" fill="#efc47c" stroke="#1e1e1c" stroke-width="1.5" /><path d="M120.7 75.8L139.1 77L149 66.1L130.6 64.8Z" fill="#fffdf9" stroke="#1e1e1c" stroke-width="0.7" /><g transform="matrix(0.9703 0.0667 0 0.9613 117.5 76.4)"><path d="M2 74H22" stroke="#74430a" stroke-width="2" stroke-opacity="1" /><path d="M2 12H22" stroke="#74430a" stroke-width="2" stroke-opacity="1" /></g></svg>
           <p>
-            The volumes you keep are your library.
+            Volumes make your library, on shelves you arrange as you like.
           </p>
         </li>
       </ol>
       <div class="aside">
+        <h3>Two repositories</h3>
         <div>
-          <h3>On disk</h3>
           <p>
-            The record is folders and Markdown files, and you can read all of it without Scriitor.
-            Your products sit beneath the volume, and none of the record ships with them.
+            Your product stays in its own git repository, and the record gets another: the volume.
+            You check the product out beneath the volume, where the agents can work on it, and none of the record ships with it.
+            The record is Markdown files, which you can read without Scriitor.
           </p>
         </div>
-        <ul class="tree">
-          <li style="--depth: 0"><code>library/</code><span>Your library, on your own machine</span></li>
-          <li style="--depth: 1"><code>work/</code><span>A shelf, named as you like</span></li>
-          <li style="--depth: 2"><code>your-project/</code><span>A volume: one project, one git repository</span></li>
-          <li style="--depth: 3"><code>memory/</code><span>What every later session needs to know</span></li>
-          <li style="--depth: 3"><code>users/you/memory/</code><span>What your own sessions know about you</span></li>
-          <li style="--depth: 3"><code>stories/</code></li>
-          <li style="--depth: 4"><code>requirements/</code><span>A story</span></li>
-          <li style="--depth: 5"><code>memory/</code><span>What this story’s sessions need to know</span></li>
-          <li style="--depth: 5"><code>chapters/</code></li>
-          <li style="--depth: 6"><code>chapter-20270104z-01/</code><span>A chapter, named by the day it began</span></li>
-          <li style="--depth: 7"><code>plans/plan-01.md</code><span>What the chapter is to do, and in what order</span></li>
-          <li style="--depth: 7"><code>page-01.md</code><span>A page</span></li>
-          <li style="--depth: 7"><code>page-02.md</code><span>The next page</span></li>
-          <li style="--depth: 7"><code>summary.md</code><span>What was done, and what is left open</span></li>
-          <li style="--depth: 3"><code>worktrees/</code></li>
-          <li style="--depth: 4"><code>your-product/</code><span>A product, in a git repository of its own</span></li>
-        </ul>
       </div>
       <div class="aside">
-        <h3>What a story is</h3>
+        <h3>If you know Scrum</h3>
         <div>
           <p>
-            A story is one part of a project that is worked on its own: the requirements, the implementation, the manual.
-            It has chapters and a memory of its own.
+            A story here isn’t a user story or a ticket.
+            It has no estimate and no sprint, and nobody marks it done: it is where the work on one part of the project is written down.
             A volume holds one story or several, as a book can.
-          </p>
-          <p>
-            If you know Scrum: it isn’t a user story or a ticket.
-            It has no estimate and no sprint, and nobody marks it done: it is where the work on that part of the project is written down.
           </p>
         </div>
       </div>
@@ -188,11 +168,15 @@
       <div class="team-columns">
         <div>
           <p>
-            Git starts at the volume, so the volume is what a team shares.
-            Everyone on the project has a clone of it, works with agents of their own, and commits to the same record.
+            You share the volume the way you share code: it sits on a git host, and everyone on the project has a clone.
+            People and agents can work at the same time, each session in a clone of its own.
+            They all commit to the same record; git merges what they commit, and says where two commits disagree.
           </p>
           <p>
-            The library around it is yours.
+            On the git host, you decide who has access, as you do for your code.
+          </p>
+          <p>
+            The library around the volume is yours.
             You choose which volumes to keep and how to arrange them, and your colleagues choose theirs.
           </p>
           <p>
@@ -246,7 +230,7 @@
           <div class="panel">
             <p>
               The agent marks the change in the plan itself, and its next page says why.
-              The phases are those of your own plan, and a change to their scope or their order waits for your approval.
+              A change to the plan’s scope or its order waits for your approval.
               A specification that changes gets a commit for the new text and a page for the reason, so whoever finds older work at odds with it can tell which of the two came later.
             </p>
           </div>
@@ -266,9 +250,10 @@
           <div class="panel">
             <p>
               When a chapter has done what it set out to do, the agent writes its summary.
-              Later chapters start from that, and leave the pages behind it closed until someone needs a detail.
+              Later chapters start from the summary, and the pages behind it stay closed until someone needs a detail.
               Whatever still matters moves to the memory of the story or the volume, and entries that have served their purpose are deleted.
-              No session has to read the whole record.
+              An agent can take in only so much text in one session.
+              No session has to read the whole record, which leaves room for the work.
             </p>
           </div>
         </details>
@@ -286,74 +271,6 @@
       </div>
     </section>
 
-    <section class="rows-section section" aria-labelledby="what-scriitor-doesnt-do">
-      <div class="section-heading">
-        <h2 id="what-scriitor-doesnt-do">What Scriitor doesn’t do</h2>
-      </div>
-      <div class="rows">
-        <article>
-          <h3>It doesn’t give your agents roles, or your project stages.</h3>
-          <div>
-            <p>
-              You run the work your way, with a development method or without one, and Scriitor records what happens.
-            </p>
-          </div>
-        </article>
-        <article>
-          <h3>It doesn’t run your agents.</h3>
-          <div>
-            <p>
-              You bring the agent; Scriitor is what it reads and where it writes.
-            </p>
-          </div>
-        </article>
-        <article>
-          <h3>It doesn’t support two sessions in one copy.</h3>
-          <div>
-            <p>
-              Each copy of a volume has one current chapter, and two agents at work in it at once could overwrite each other’s pages.
-            </p>
-          </div>
-        </article>
-        <article>
-          <h3>It doesn’t check what agents write.</h3>
-          <div>
-            <p>
-              Nothing checks a page against the work it describes, and nothing holds an agent to a rule.
-              A page is the agent’s own account, and a rule is text it reads at every start.
-              You review what it wrote in git, like any commit, and a page that turns out wrong is corrected in place.
-            </p>
-          </div>
-        </article>
-        <article>
-          <h3>It doesn’t control access.</h3>
-          <div>
-            <p>
-              Who can read a volume is decided by whoever hosts its repository.
-              Who works on what is decided by the team.
-              Where two people’s commits disagree, git says so.
-            </p>
-          </div>
-        </article>
-        <article>
-          <h3>It doesn’t schedule.</h3>
-          <div>
-            <p>
-              A plan puts the work in order and sets no dates; if you keep a schedule, the record can hold it as one more document.
-            </p>
-          </div>
-        </article>
-        <article>
-          <h3>It comes with no rules written for your field.</h3>
-          <div>
-            <p>
-              You write them, and they grow with the work.
-            </p>
-          </div>
-        </article>
-      </div>
-    </section>
-
     <section class="cases section" aria-labelledby="use-cases">
       <div class="section-heading">
         <h2 id="use-cases">Use cases</h2>
@@ -368,6 +285,7 @@
           <h3>Rewriting an old system</h3>
           <p>
             The agents work out what the old code really does, and the record keeps your reason for each behaviour you carry over or drop.
+            Work on the next version starts from that record.
           </p>
         </article>
         <article>
@@ -375,27 +293,30 @@
           <h3>Cleaning up data before a migration</h3>
           <p>
             You decide once how to merge duplicate customers or retire old items, and the sessions that clean the next batch read the rule first.
+            The next time you import data, the rules are already written.
           </p>
         </article>
         <article>
           <p class="field">Manufacturing</p>
-          <h3>Connecting the shop floor to the business system</h3>
+          <h3>Connecting machines to the business system</h3>
           <p>
-            The software on the machines, the business system and the link between them can each have a repository of their own, under one record.
+            The software that runs the machines and the system that tracks orders and stock are often built apart, each in a repository of its own.
+            One record covers both, and the link between them: what each sends the other, and why.
           </p>
         </article>
         <article>
           <p class="field">Logistics</p>
-          <h3>Connecting carriers</h3>
+          <h3>Connecting to shipping companies</h3>
           <p>
-            Each carrier gets a chapter of its own, so the one that hasn’t answered yet can wait while you connect the next.
+            Each shipping company has its own system for labels and tracking, and connecting to each one is a chapter of its own.
+            When one of them is slow to answer a question, its chapter waits while you go on with the next.
           </p>
         </article>
         <article>
           <p class="field">Engineering</p>
           <h3>Writing the specification that several products are built to</h3>
           <p>
-            When the text changes, the people building to it can read what changed, why, and which product still follows the older version.
+            When the specification needs a new revision, the people building to it can read what changed, why, and which product still follows the older version.
           </p>
         </article>
         <article>
@@ -417,7 +338,7 @@
           <h3>Where does our data go?</h3>
           <div>
             <p>
-              The record is files in a git repository you own and host where you choose.
+              The record is files in a git repository that you own, host where you choose and share with your team.
               Scriitor runs no server.
               The agent you use sends what it reads to its model provider, as it does without Scriitor.
             </p>
@@ -428,6 +349,16 @@
           <div>
             <p>
               Git, the <code>scrii</code> tool on each person’s machine, and an AI&nbsp;agent that can follow a skill and run commands.
+            </p>
+          </div>
+        </article>
+        <article>
+          <h3>Where do our own procedures go?</h3>
+          <div>
+            <p>
+              A procedure that one project follows goes in its volume.
+              Those that several projects share, such as your SOPs, can have a repository of their own, which you check out beneath each volume.
+              A rule in the volume tells the agents when to read them.
             </p>
           </div>
         </article>

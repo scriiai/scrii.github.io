@@ -79,15 +79,10 @@ h2 { font-size: clamp(2.5rem, 3.9vw, 4rem); line-height: 1.05; margin-bottom: 0;
 .connected h3 { margin-bottom: .75rem; }
 
 .levels { display: grid; gap: 1.5rem; grid-template-columns: repeat(5, minmax(0, 1fr)); list-style: none; margin: 0; padding: 0; }
-.levels li { display: flex; flex-direction: column; justify-content: flex-end; }
+.levels li { display: flex; flex-direction: column; }
 .levels svg { height: 12rem; margin-bottom: 1rem; width: 100%; }
 .levels p { line-height: 1.35; text-align: center; text-wrap: balance; }
 svg text { font-family: var(--serif); font-size-adjust: none; }
-
-.tree { font-size: 1.0625rem; line-height: 1.45; list-style: none; margin: 0; padding: 0; }
-.tree li { align-items: baseline; border-top: 1px solid var(--rule); display: grid; gap: 0 1.5rem; grid-template-columns: minmax(0, 18rem) minmax(0, 1fr); padding: .4rem 0; }
-.tree li:last-child { border-bottom: 1px solid var(--rule); }
-.tree code { font-size: .875rem; padding-left: calc(var(--depth) * 1.125rem); white-space: nowrap; }
 
 .team-columns { align-items: center; display: grid; gap: 3rem 5rem; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); }
 .team figure { margin: 0; text-align: center; }
@@ -168,9 +163,6 @@ footer { border-top: 1px solid var(--rule); min-height: 8rem; }
   .section-heading { margin-bottom: 2.5rem; }
   .aside { margin-top: 3.5rem; }
   .case-grid { gap: 2.25rem; grid-template-columns: 1fr; }
-  .tree li { gap: .125rem; grid-template-columns: 1fr; padding: .6rem 0; }
-  .tree code { padding-left: 0; white-space: normal; }
-  .tree li { padding-left: calc(var(--depth) * .75rem); }
   .shelves { gap: 1rem; }
   footer { min-height: 6rem; }
 }
